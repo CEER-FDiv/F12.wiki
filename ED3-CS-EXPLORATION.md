@@ -1,4 +1,4 @@
-Task 1
+TASK 1
 | Objectives | Weights |
 |------------|---------|
 | Safety     |     9    |
@@ -11,7 +11,7 @@ Task 1
 | User friendly    |     8    |
 | Cost       |         |
 
-Task 2 
+TASK 2 
 | Design Objectives | Weights | Design 1 | Design 2 | Design 3 |
 |-------------------|---------|----------|----------|----------|
 | Safety            |   9      |          |     Datam     |          | 
