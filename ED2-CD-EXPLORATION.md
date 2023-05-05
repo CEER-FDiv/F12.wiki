@@ -1,3 +1,5 @@
+ACTIVITY 1 : QUESTION AND ANSWER 
+
 | SL no | Functions from User Perspective | Functions from Designer perspective |
 |-------|---------------------------------|-------------------------------------|
 | 1 |Collects the balls from any direction| It has modern sensors which can sense 360 degree|   
@@ -12,6 +14,7 @@
 |10| It should charge in minimum time | It takes only 30 min charge |
 |11| What is the battery life | It runs up to 10 times collections after every full charge |
 
+ACTIVITY 2 : FUNCTION TREE
 
 
 
@@ -23,7 +26,7 @@
 
 
 
-
+ACTIVITY 3 : MORPHOLOGICAL CHART 
 
 
 
