@@ -1,23 +1,24 @@
 Task 1
 | Objectives | Weights |
 |------------|---------|
-| Safety     |         |
-| Ease of use|         |
-| portability|         | 
-| Use of standard parts|         | 
+| Safety     |     9    |
+| Ease of use|     6    |
+| portability|     7    | 
+| Use of standard parts|    5     | 
+|
 | Cost       |         |
 
 Task 2 
 | Design Objectives | Weights | Design 1 | Design 2 | Design 3 |
 |-------------------|---------|----------|----------|----------|
-| Safety            |         |          |          |          | 
-| Ease of use       |         |          |          |          |
-| Portability       |         |          |          |          |
-| Use of standard parts |          |         |         |          |
-| Cost              |         |          |          |          |
-| score (+)         |         |          |          |          |
-| Score (-)         |         |          |          |          |
-| TOTAL             |         |          |          |          |
+| Safety            |   9      |          |     Datam     |          | 
+| Ease of use       |   6      |          |     Datam     |          |
+| Portability       |   7      |          |     Datam     |          |
+| Use of standard parts |     5       |         |  Datam    |          |
+| Cost              |   1      |          |               |          |
+| score (+)         |         |          |               |          |
+| Score (-)         |         |          |               |          |
+| TOTAL             |         |          |               |          |
 
 
 
