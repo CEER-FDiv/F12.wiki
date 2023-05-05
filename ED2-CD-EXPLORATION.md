@@ -14,7 +14,11 @@ ACTIVITY 1 : QUESTION AND ANSWER
 |10| It should charge in minimum time | It takes only 30 min charge |
 |11| What is the battery life | It runs up to 10 times collections after every full charge |
 
+
 ACTIVITY 2 : FUNCTION TREE
+
+![image](https://user-images.githubusercontent.com/131294001/236488577-87f69b01-9366-47a8-822f-7f90936a598c.png)
+
 
 
 
@@ -27,6 +31,14 @@ ACTIVITY 2 : FUNCTION TREE
 
 
 ACTIVITY 3 : MORPHOLOGICAL CHART 
+
+|SI No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4 |
+|-------|--------------|---------|---------|---------|---------|
+|1|Sensing|Ball sensor|Motion sensor|Static sensor|Sarlie runner exercise ball sensor|
+|2|Identificatin|Weight|Shape|Height|Object|
+|3|Storage|Ball hopper|Empty container|Round shape vessel|U shaped vessel|
+|4|Ball handling|paddle|Scoop|Vacuum|Met|
+
 
 
 
