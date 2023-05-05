@@ -14,14 +14,14 @@ TASK 1
 TASK 2 
 | Design Objectives | Weights | Design 1 | Design 2 | Design 3 |
 |-------------------|---------|----------|----------|----------|
-| Safety            |   9      |          |     Datam     |          | 
-| Ease of use       |   6      |          |     Datam     |          |
-| Portability       |   7      |          |     Datam     |          |
-| Use of standard parts |     5       |         |  Datam    |          |
-| Asthetics         |    6      |         |    Datam           |           |
-| Maintainance      |    5      |          |   Datam           |           |
-| Installation      |    0      |          |   Datam           |           |
-|  User friendly    |    8      |          |    Datam          |          |
+| Safety            |   9      |          |     Datum     |          | 
+| Ease of use       |   6      |          |     Datum     |          |
+| Portability       |   7      |          |     Datum     |          |
+| Use of standard parts |     5       |         |  Datum    |          |
+| Asthetics         |    6      |         |    Datum           |           |
+| Maintainance      |    5      |          |   Datum           |           |
+| Installation      |    0      |          |   Datum           |           |
+|  User friendly    |    8      |          |    Datum          |          |
 | Cost              |   1      |          |               |          |
 | score (+)         |         |          |               |          |
 | Score (-)         |         |          |               |          |
