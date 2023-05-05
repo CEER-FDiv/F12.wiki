@@ -1,8 +1,8 @@
-Welcome to the F12 
-Team information 
-Team F-12 
-3 Members 
-Name : Rohan kulkarni
-Name : Shraman 
-Name : Somnath 
+Welcome to the F12 <br>
+Team information <br>
+Team F-12 <br>
+3 Members <br>
+Name : Rohan kulkarni  <br>
+Name : Shraman  <br>
+Name : Somnath  <br>
  
