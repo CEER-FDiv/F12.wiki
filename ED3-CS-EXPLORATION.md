@@ -27,18 +27,27 @@ TASK 2
 | Score (-)         |         |          |               |          |
 | TOTAL             |         |          |               |          |
 
-Desgins 
+ Desgins 
+
+Desgin 01
+
 
 ![WhatsApp Image 2023-05-11 at 7 38 41 PM](https://github.com/CEER-FDiv/F12/assets/131294001/926c94fa-5423-48d6-9652-f49c41d1b669)
 
+
+Design 02
 
 
 ![WhatsApp Image 2023-05-11 at 7 39 01 PM](https://github.com/CEER-FDiv/F12/assets/131294001/071b08ee-5b92-423e-948e-2572c8656012)
 
 
+Design 03
+
 
 ![WhatsApp Image 2023-05-11 at 7 39 22 PM](https://github.com/CEER-FDiv/F12/assets/131294001/3067c1a6-acac-4c92-b3f3-2a47be2148f9)
 
+
+Selected Design 03
 
 
 ![WhatsApp Image 2023-05-11 at 7 39 01 PM](https://github.com/CEER-FDiv/F12/assets/131294001/071b08ee-5b92-423e-948e-2572c8656012)
