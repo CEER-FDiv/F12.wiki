@@ -21,25 +21,25 @@ ACTIVITY 3 : INTERACTION DETAILS
 |Sensing unit|Identification unit|Storage unit|Ball handling unit|
 |------------|-------------------|------------|------------------|
 |Spatial||||
-|Data||||
+|Data|yes|yes|yes|
 |Material||||
 
 |Identification unit|Sensing unit|Storage unit|Ball handling unit|
 |-------------------|------------|------------|------------------|
 |Spatial|--|||
-|Data||||
+|Data|yes|yes|yes|
 |Material||||
 
 |Storage unit|Identification unit|Sensing unit|Ball handling unit|
 |-------------------|------------|------------|------------------|
 |Spatial|||
-|Data|||
-|Material|||
+|Data|yes|yes|yes|
+|Material||||
 
 Ball handling unit|Storage unit|Identification unit|Sensing unit|
 |-------------------|------------|------------|------------------|
 |Spatial|||
-|Data|||
+|Data|yes|yes|yes|
 |Material|||
 
 
