@@ -63,17 +63,17 @@ Selected Design 03
 |  |Space||
 |  |Cost||
 ||||||
-|2.|safety||
-|  |Ease of use||
-|  |Installation||
-|  |Space||
-|  |Cost||
+|2.|safety|datum|
+|  |Ease of use|datum|
+|  |Installation|datum|
+|  |Space|datum|
+|  |Cost|datum|
 ||||||
-|3.|safety||
-|  |Ease of use||
-|  |Installation||
-|  |Space||
-|  |Cost||
+|3.|safety|16|
+|  |Ease of use|17|
+|  |Installation|5|
+|  |Space|16|
+|  |Cost|4|
 
 
 
