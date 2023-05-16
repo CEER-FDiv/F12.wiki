@@ -44,3 +44,31 @@ Desgins
 ![WhatsApp Image 2023-05-11 at 7 39 01 PM](https://github.com/CEER-FDiv/F12/assets/131294001/071b08ee-5b92-423e-948e-2572c8656012)
 
 
+
+##  Task Justification:
+| Design No.| Objective | Score Allocated | Justification for the score |
+|-----------|-----------|-----------------|-----------------------------|
+|1.|safety||
+|  |Ease of use||
+|  |Installation||
+|  |Space||
+|  |Cost||
+||||||
+|2.|safety||
+|  |Ease of use||
+|  |Installation||
+|  |Space||
+|  |Cost||
+||||||
+|3.|safety||
+|  |Ease of use||
+|  |Installation||
+|  |Space||
+|  |Cost||
+
+
+
+
+
+
+
