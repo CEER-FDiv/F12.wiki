@@ -6,7 +6,12 @@ ACTIVITY 1 : FUNCTION CLUSTERING
 
 
 ACTIVITY 2 : SUBSYSTEM LIST
-
+|SL.NO.|Subsystem|
+|------|--------|
+|1|Sensing unit|
+|2|Identification unit|
+|3|Storage unit|
+|4|Ball handling unit|
 
 
 
