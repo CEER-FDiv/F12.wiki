@@ -1,6 +1,7 @@
 |ACTIVITY 1 : FUNCTION CLUSTERING| 
 |--------------------------------|
-|<img scr=""/>|
+![image](https://github.com/CEER-FDiv/F12/assets/131421251/e8fd7cbd-68f5-43a0-a652-f23c1e36a52b)
+
 
 
 
