@@ -40,7 +40,7 @@ Prepare a list of Design Objectives.
 |05|Machine should be made with safe and light weight |
 |06|Machine should be able to collect the ball |
 
-### Problem definition version 1.1 :-
+ Problem definition version 1.1 :-
  1.4 Identify constraints
 Step 1:Prepare a list of design constraints
 |Sl.No|Constraints|
@@ -49,11 +49,11 @@ Step 1:Prepare a list of design constraints
 |02|The cost of the machine should be between 1k and 2k |
 |03|The machine should be able to store 20 balls|
 |04|Machine should be durable for 8 to 10 uses.|
-|05|Maximum noise level produced by the machine should be below 30-40 decibels|
+|05|Machine should be less weighted.|
 |06|The device should last at least 3-4 years|
 
 
-### Problem definition version 1.2 :-
+ Problem definition version 1.2 :-
  1.5 Establish Functions
 Step 1:Prepare a list of design functions
 |Sl.No|Functions|
@@ -62,9 +62,9 @@ Step 1:Prepare a list of design functions
 |02|The device should be able to cool automatically on heating|
 |03|The parts of the device should be removable|
 |04|The speed of the bowl should be adjustable|
-## Problem Definition
-<br>
 
+Problem Definition
+<br>
 
 
 
