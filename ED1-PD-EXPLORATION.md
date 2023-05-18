@@ -1,5 +1,8 @@
-ACTIVITY
- 1.1 : QUESTION AND ANSWER 
+NEED STATEMENT : 
+A Indoor/Outdoor sports complex from Hubli requires smart equipments to use while  conducting sports or for sessions
+ <br>
+
+### 1.1 : QUESTION AND ANSWER 
 
 | S.no | Question | Answers | Objective | Functions | Constraints |
 |------|----------|---------|-----------|-----------|-------------|
@@ -19,7 +22,7 @@ ACTIVITY
 |  14  |Sure then I would like to talk with my colleague with this . | Ok regarding this you can take your time , we will start our work with our equipment .  |  ✔️  |    |    |
 |  15  | Fine then lets have deal with these with ping pong ball collector machine. |  Sure perfectly fine ! Thank you ..  |  ✔️  |    |    |
 
- 1.2 Basic survey and requirements
+### 1.2 Basic survey and requirements
 |SR.NO|Observation from survey|Requirements|
 |-----|-----------------------|------------|
 |01|Machine|it should be remote controlled |
@@ -29,7 +32,7 @@ ACTIVITY
 |05|Materials to be used |Materials used to build, must be safe and light weight |
 |06|No of operations|The machine should work fine for at least 8 to 10 attempts|
 
- 1.3 Identifying Clients Objectives:
+### 1.3 Identifying Clients Objectives:
 Prepare a list of Design Objectives.
 |SR.NO|Objectives|
 |-----|----------|
@@ -41,7 +44,7 @@ Prepare a list of Design Objectives.
 |06|Machine should be able to collect the ball |
 
  
- 1.4 Identify constraints
+ ### 1.4 Identify constraints
 Step 1:Prepare a list of design constraints
 |Sl.No|Constraints|
 |-----|-----------|
@@ -54,7 +57,7 @@ Step 1:Prepare a list of design constraints
 
 
  
- 1.5 Establish Functions
+ ### 1.5 Establish Functions
 Step 1:Prepare a list of design functions
 |Sl.No|Functions|
 |-----|---------|
@@ -63,7 +66,7 @@ Step 1:Prepare a list of design functions
 |03|The parts of the device should be removable|
 |04Indicate that process has been completed to the user|
 
-Problem Definition
+### Problem Definition
 <br>
 The ping pong collector machine should be designed to accurately and efficiently collect ping pong balls from the playing area while ensuring hygienic conditions. It should be portable, allowing for easy movement and setup in various ping pong playing environments. The machine must have user-friendly controls and operation, requiring minimal training to use effectively. It should have a compact design, not exceeding a certain volume, to ensure easy storage and transportation.
 
