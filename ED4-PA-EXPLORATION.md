@@ -34,15 +34,15 @@
 
 |Storage unit|Identification unit|Sensing unit|Ball handling unit|
 |-------------------|------------|------------|------------------|
-|Spatial|||
+|Spatial|--||
 |Data|yes|yes|yes|
-|Material||||
+|Material|yes|yes|yes|
 
 Ball handling unit|Storage unit|Identification unit|Sensing unit|
 |-------------------|------------|------------|------------------|
-|Spatial|||
-|Data|yes|yes|yes|
-|Material|||
+|Spatial|--|--|--|
+|Data|yes|yes|yes|yes|
+|Material|yes|yes|yes|
 
 
 
