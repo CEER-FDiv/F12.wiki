@@ -10,20 +10,20 @@
 | Installation |      7     |
 | User friendly    |     8    |
 |        |         |
-| Cost       |         |
+|       |         |
 
 ### 3.2 Selection of Desgin/concept 
 | Design Objectives | Weights | Design 1 | Design 2 | Design 3 |
 |-------------------|---------|----------|----------|----------|
-| Safety            |   9      |         |          |          | 
-| Ease of use       |   6      |          |          |          |
-| Portability       |   7      |          |     Datum     |          |
-| Use of standard parts |     5       |         |  Datum    |          |
-| Asthetics         |    6      |         |    Datum           |           |
-| Maintainance      |    5      |          |   Datum           |           |
-| Installation      |    7      |          |   Datum           |           |
-|  User friendly    |    8      |          |    Datum          |          |
-| Cost              |   1      |          |               |          |
+| Safety            |   8      |  -        |   +       |  DATAM        | 
+| Ease of use       |    7     |     -     |   +      |  DATAM        |
+| Portability       |     4   |      0    |    0     |  DATAM        |
+| Use of standard parts |  5   |    +       |  +     |  DATAM        |
+| Asthetics         |   7      |   -      |     ++          |  DATAM         |
+| Maintainance      |    3      |    +      |   ++           |  DATAM         |
+| Installation      |     6     |    --      |       +       |  DATAM         |
+|  User friendly    |    5      |    +      |   +           |  DATAM        |
+| Cost              |     4    |     -     |     -          | DATAM         |
 | score (+)         |         |          |               |          |
 | Score (-)         |         |          |               |          |
 | TOTAL             |         |          |               |          |
