@@ -42,7 +42,7 @@ Ball handling unit|Storage unit|Identification unit|Sensing unit|
 |-------------------|------------|------------|------------------|
 |Spatial|--|--|--|
 |Data|yes|yes|yes|yes|
-|Material|yes|yes|yes|
+|Material|yes|--|yes|
 
 
 
