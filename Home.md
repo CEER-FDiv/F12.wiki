@@ -9,7 +9,8 @@ Group name: F- 12
 |Sl.No|Name|Hobbies|SRN| phone number|Div | Email  |Photo|
 |-----|----|-------|-----|----------|--|------|-----|
 |1|Rohan Kulkarni |Reading books, Playing chess, Beatbox |02FE22BCS083 | 8095753970| F |rohankulkarni308@gmail.com  |     |
-|2|Sharaman Kanthi| Travelling , Playing Video games , Playing cricket  |02FE22BEC092 | 9606256753 | F  |      |      |
-|3|Somnath Burud | Watching series , Watching movies , Playing Volleyball |02FE22BCS144 |8050442182   | F |    |       |
+|2|Sharaman Kanthi| Travelling , Playing Video games , Playing cricket  |02FE22BEC092 | 9606256753 | F  |shramankanthi30@gmail.com    | <img src="https://github.com/CEER-FDiv/F12/assets/131421251/398d84d0-4a58-48ea-bf93-25b28aa47bc8" lenght="130" width="130">     |
+|3|Somnath Burud | Watching series , Watching movies , Playing Volleyball |02FE22BCS144 |8050442182   | F |    |  <img src = "https://github.com/CEER-FDiv/F12/assets/131421251/0d155832-9dab-4236-9337-21bd98d6186e" lenght="130" width="130"> 
+     |
 
  
