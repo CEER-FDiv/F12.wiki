@@ -1,4 +1,4 @@
-NEED STATEMENT : 
+### NEED STATEMENT : 
 A Indoor/Outdoor sports complex from Hubli requires smart equipments to use while  conducting sports or for sessions
  <br>
 
@@ -66,7 +66,7 @@ Step 1:Prepare a list of design functions
 |03|The parts of the device should be removable|
 |04Indicate that process has been completed to the user|
 
-### Problem Definition
+### 1.6 Problem Definition
 <br>
 The ping pong collector machine should be designed to accurately and efficiently collect ping pong balls from the playing area while ensuring hygienic conditions. It should be portable, allowing for easy movement and setup in various ping pong playing environments. The machine must have user-friendly controls and operation, requiring minimal training to use effectively. It should have a compact design, not exceeding a certain volume, to ensure easy storage and transportation.
 
