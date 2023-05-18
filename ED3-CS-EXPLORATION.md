@@ -1,4 +1,4 @@
-### TASK 1
+### 3.1 Ratings
 | Objectives | Weights |
 |------------|---------|
 | Safety     |     9    |
@@ -11,7 +11,7 @@
 | User friendly    |     8    |
 | Cost       |         |
 
-### TASK 2 
+### 3.2 Selection of Desgin/concept 
 | Design Objectives | Weights | Design 1 | Design 2 | Design 3 |
 |-------------------|---------|----------|----------|----------|
 | Safety            |   9      |         |     Datum     |          | 
@@ -29,7 +29,7 @@
 
  
 
-###  Task Justification:
+### 3.3 Task Justification:
 | Design No.| Objective | Score Allocated | Justification for the score |
 |-----------|-----------|-----------------|-----------------------------|
 |1.|safety||
