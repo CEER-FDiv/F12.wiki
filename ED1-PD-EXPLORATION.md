@@ -40,7 +40,7 @@ Prepare a list of Design Objectives.
 |05|Machine should be made with safe and light weight |
 |06|Machine should be able to collect the ball |
 
- Problem definition version 1.1 :-
+ 
  1.4 Identify constraints
 Step 1:Prepare a list of design constraints
 |Sl.No|Constraints|
@@ -53,19 +53,19 @@ Step 1:Prepare a list of design constraints
 |06|The device should last at least 3-4 years|
 
 
- Problem definition version 1.2 :-
+ 
  1.5 Establish Functions
 Step 1:Prepare a list of design functions
 |Sl.No|Functions|
 |-----|---------|
-|01|The device should be able to shoot the ball|
+|01|The device should be able to detect ball |
 |02|The device should be able to cool automatically on heating|
 |03|The parts of the device should be removable|
-|04|The speed of the bowl should be adjustable|
+|04Indicate that process has been completed to the user|
 
 Problem Definition
 <br>
-
+The ping pong collector machine should be designed to accurately and efficiently collect ping pong balls from the playing area while ensuring hygienic conditions. It should be portable, allowing for easy movement and setup in various ping pong playing environments. The machine must have user-friendly controls and operation, requiring minimal training to use effectively. It should have a compact design, not exceeding a certain volume, to ensure easy storage and transportation.
 
 
 
