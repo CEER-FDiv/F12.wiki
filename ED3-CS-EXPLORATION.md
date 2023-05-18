@@ -1,14 +1,14 @@
 ### 3.1 Ratings
 | Objectives | Weights |
 |------------|---------|
-| Safety     |     9    |
-| Ease of use|     6    |
-| portability|     7    | 
+| Safety     |     8    |
+| Ease of use|     7    |
+| portability|     4    | 
 | Use of standard parts|    5     | 
-| Asthetics |    6      | 
-| Maintainance |      5    |
-| Installation |      7     |
-| User friendly    |     8    |
+| Asthetics |    7       | 
+| Maintainance |      3    |
+| Installation |      6     |
+| User friendly    |     5    |
 |        |         |
 |       |         |
 
@@ -26,7 +26,7 @@
 | Cost              |     4    |     -     |     -          | DATUM         |
 | score (+)         |         |     13     |      51         |          |
 | Score (-)         |         |     -39     |      -4         |          |
-| TOTAL             |         |          |               |          |
+| TOTAL             |         |    26      |         47      |          |
 
 
 
