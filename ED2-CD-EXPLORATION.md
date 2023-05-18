@@ -1,4 +1,4 @@
-ACTIVITY 1 : QUESTION AND ANSWER 
+### 2.1 Establishing Functions 
 
 | SL no | Functions from User Perspective | Functions from Designer perspective |
 |-------|---------------------------------|-------------------------------------|
@@ -15,7 +15,7 @@ ACTIVITY 1 : QUESTION AND ANSWER
 |11| What is the battery life | It runs up to 10 times collections after every full charge |
 
 
-ACTIVITY 2 : FUNCTION TREE
+### 2.2 FUNCTION TREE
 
 ![image](https://user-images.githubusercontent.com/131294001/236488577-87f69b01-9366-47a8-822f-7f90936a598c.png)
 
@@ -30,7 +30,7 @@ ACTIVITY 2 : FUNCTION TREE
 
 
 
-ACTIVITY 3 : MORPHOLOGICAL CHART 
+### 2.3 MORPHOLOGICAL CHART 
 
 |SI No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4 |
 |-------|--------------|---------|---------|---------|---------|
