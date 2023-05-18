@@ -1,7 +1,7 @@
 ##  Need statement
 An indoor sports complex from Hubli requires smart
 equipment to use while conducting sports activity
-## 2.1 Question and answer
+## 1.1 Question and answer
    
 |SL.No|Questions|Answers|Objective/Function/Constraint|
 |-----|---------|-------|-----------------------------|
