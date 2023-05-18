@@ -47,10 +47,6 @@ Design 03
 ![WhatsApp Image 2023-05-11 at 7 39 22 PM](https://github.com/CEER-FDiv/F12/assets/131294001/3067c1a6-acac-4c92-b3f3-2a47be2148f9)
 
 
-Selected Design 03
-
-
-![WhatsApp Image 2023-05-11 at 7 39 01 PM](https://github.com/CEER-FDiv/F12/assets/131294001/071b08ee-5b92-423e-948e-2572c8656012)
 
 
 
