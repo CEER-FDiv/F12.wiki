@@ -43,6 +43,8 @@ Prepare a list of Design Objectives.
 |05|Machine should be made with safe and light weight |
 |06|Machine should be able to collect the ball |
 
+### Problem definition 1.3.1:
+ A sports complex from Hubli requires a Remote controlled  portable smart device to conduct sports activities, machine should be light weight and easy to understand by users and safe for user .
  
  ### 1.4 Identify constraints
 Step 1:Prepare a list of design constraints
@@ -55,7 +57,8 @@ Step 1:Prepare a list of design constraints
 |05|Machine should be less weighted.|
 |06|The device should last at least 3-4 years|
 
-
+### Problem definition 1.4.1 : 
+Design a Remote controlled sports  machine which should be 1.5x1.5x1.5 sqft and the weight should be less than 3.5 Kg. The machine battery should last for atleast 2 hours and the collector should able to collect  and the overall cost of the machine should not exceed Rs3k.
  
  ### 1.5 Establish Functions
 Step 1:Prepare a list of design functions
@@ -64,10 +67,9 @@ Step 1:Prepare a list of design functions
 |01|The device should be able to detect ball |
 |02|The device should be able to cool automatically on heating|
 |03|The parts of the device should be removable|
-|04Indicate that process has been completed to the user|
+|04| Indicate that process has been completed to the user|
 
-### 1.6 Problem Definition
-<br>
+### Problem Definition 1.5.1:
 The ping pong collector machine should be designed to accurately and efficiently collect ping pong balls from the playing area while ensuring hygienic conditions. It should be portable, allowing for easy movement and setup in various ping pong playing environments. The machine must have user-friendly controls and operation, requiring minimal training to use effectively. It should have a compact design, not exceeding a certain volume, to ensure easy storage and transportation.
 
 
