@@ -1,5 +1,5 @@
-### 4.1 FUNCTION CLUSTERING
-|--------------------------------|
+### 4.1 Function clustering 
+
 ![image](https://github.com/CEER-FDiv/F12/assets/131421251/e8fd7cbd-68f5-43a0-a652-f23c1e36a52b)
 
 
@@ -7,7 +7,7 @@
 
 
 
-### 4.2 : SUBSYSTEM LIST
+### 4.2 : Subsystem list 
 |SL.NO.|Subsystem|
 |------|--------|
 |1|Sensing unit|
@@ -19,7 +19,7 @@
 
 
 
-###  4.3 : INTERACTION DETAILS 
+###  4.3 : Interaction list 
 |Sensing unit|Identification unit|Storage unit|Ball handling unit|
 |------------|-------------------|------------|------------------|
 |Spatial||||
