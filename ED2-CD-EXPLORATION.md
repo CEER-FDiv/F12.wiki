@@ -34,7 +34,7 @@
 
 |SI No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4 |
 |-------|--------------|---------|---------|---------|---------|
-|1|Sensing|Ball sensor|Motion sensor|Static sensor|Sarlie runner exercise ball sensor|
+|1|Sensing|Ball sensor<img src="https://github.com/CEER-FDiv/F12/assets/131421251/1fd4e042-831c-4ed2-b1f4-575a830f0a5c.jpg" lenght="130" width="130">|Motion sensor|Static sensor|Sarlie runner exercise ball sensor|
 |2|Identificatin|Weight|Shape|Height|Object|
 |3|Storage|Ball hopper|Empty container|Round shape vessel|U shaped vessel|
 |4|Ball handling|paddle|Scoop|Vacuum|Met|
