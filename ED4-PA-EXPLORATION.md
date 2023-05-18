@@ -28,13 +28,13 @@
 
 |Identification unit|Sensing unit|Storage unit|Ball handling unit|
 |-------------------|------------|------------|------------------|
-|Spatial|--|||
+|Spatial|--|--|--|
 |Data|yes|yes|yes|
-|Material||||
+|Material|yes|--|--|
 
 |Storage unit|Identification unit|Sensing unit|Ball handling unit|
 |-------------------|------------|------------|------------------|
-|Spatial|--||
+|Spatial|--|||
 |Data|yes|yes|yes|
 |Material|yes|yes|yes|
 
