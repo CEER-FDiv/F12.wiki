@@ -5,7 +5,7 @@
 | Ease of use|     7    |
 | portability|     4    | 
 | Use of standard parts|    5     | 
-| Asthetics |    7       | 
+| Aesthetics |    7       | 
 | Maintainance |      3    |
 | Installation |      6     |
 | User friendly    |     5    |
@@ -19,8 +19,8 @@
 | Ease of use       |    7     |     -     |   +      |  DATUM        |
 | Portability       |     4   |      0    |    0     |  DATUM        |
 | Use of standard parts |  5   |    +       |  +     |  DATUM        |
-| Asthetics         |   7      |   -      |     ++          |  DATUM         |
-| Maintainance      |    3      |    +      |   ++           |  DATUM         |
+| Aesthetics         |   7      |   -      |     ++          |  DATUM         |
+| Maintenance      |    3      |    +      |   ++           |  DATUM         |
 | Installation      |     6     |    --      |       +       |  DATUM         |
 |  User friendly    |    5      |    +      |   +           |  DATUM        |
 | Cost              |     4    |     -     |     -          | DATUM         |
@@ -38,9 +38,9 @@
 |  |Installation       |       4          | It is not a stand alone product as that of datum                             | 
 |  |Space              |        7         |  It takes more place than the second design                            |
 |  |Cost               |      3          |   It takes more amount than that of datum                            |
-|  |                   |                 |                              |
-|  |                   |                 |                              |
-|  |                   |                 |                              |
+|  |User friendly                  |                 |                              |
+|  |  Maintenance                  |                 |                              |
+|  | Aesthetics                   |                 |                              |
 |  |                   |                 |                              |
 |2.|safety            |      9           |  It ensures the safety of user as that of datum  |
 |  |Ease of use        |    7            |   It is semi automatic so that we can control it easily       |
