@@ -6,13 +6,13 @@
 | portability|     4    | 
 | Use of standard parts|    5     | 
 | Aesthetics |    7       | 
-| Maintainance |      3    |
+| Maintenance |      3    |
 | Installation |      6     |
 | User friendly    |     5    |
-|        |         |
+|  Cost       |     4    |
 |       |         |
 
-### 3.2 Selection of Desgin/concept 
+### 3.2 Selection of Design/concept 
 | Design Objectives | Weights | Design 1 | Design 2 | Design 3 |
 |-------------------|---------|----------|----------|----------|
 | Safety            |   8      |  -        |   +       |  DATUM        | 
@@ -36,23 +36,30 @@
 |1.|safety             |       6          | It ensures less safety than the datum            |
 |  |Ease of use        |       5          |  It is a device  which is automatic                    |
 |  |Installation       |       4          | It is not a stand alone product as that of datum                             | 
-|  |Space              |        7         |  It takes more place than the second design                            |
+|  |Space              |       6         |  It takes more place than the second design                            |
 |  |Cost               |      3          |   It takes more amount than that of datum                            |
-|  |User friendly                  |                 |                              |
-|  |  Maintenance                  |                 |                              |
-|  | Aesthetics                   |                 |                              |
-|  |                   |                 |                              |
+|  |User friendly      |      7           |  It is bit complicated than datum                         |
+|  |  Maintenance      |                 |                              |
+|  | Aesthetics        |                 |                              |
+|  | portability       |                 |                              |
 |2.|safety            |      9           |  It ensures the safety of user as that of datum  |
 |  |Ease of use        |    7            |   It is semi automatic so that we can control it easily       |
 |  |Installation       |    7           |    It is stand alone product       |
 |  |Space            |     5             |   It contains less space than the datum                             |
 |  |Cost            |      9          |    It could be done in given budget                            |
-|   |                |               |                                |
-|3.|safety              |      0          |                                | 
-|  |Ease of use         |       0         |                                | 
-|  |Installation        |        0        |                                |
-|  |Space               |         0       |                                |
-|  |Cost                |          0      |                                |
+|  |User friendly     |      5           |  It is easy to work with                         |
+|  |  Maintenance       |      7         |    This device is easy to maintain                           |
+|  | Aesthetics        |        7         |  It has simple and cool design                            |
+|  | portability      |        6         |     It has compact structure   so it easily portable                      |
+|3.|safety              |      0           |                                | 
+|  |Ease of use         |       0          |                                | 
+|  |Installation        |        0         |                                |
+|  |Space               |         0        |                                |
+|  |Cost                |          0       |                                |
+|  |User friendly       |           0      |                                |
+|  |  Maintenance       |            0     |                                |
+|  | Aesthetics         |             0    |                                |  
+|  | portability        |              0   |                                |
 
 ### 3.4 Selected concept : 
 
