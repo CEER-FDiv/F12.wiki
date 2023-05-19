@@ -24,7 +24,7 @@
 |------------|-------------------|------------|------------------|
 |Spatial|--|--|--|
 |Data|yes|yes|yes|
-|Material|--|yes|--|
+|Material|--|yes|yes|
 
 |Identification unit|Sensing unit|Storage unit|Ball handling unit|
 |-------------------|------------|------------|------------------|
