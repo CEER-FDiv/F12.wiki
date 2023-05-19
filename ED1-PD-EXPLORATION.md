@@ -1,5 +1,5 @@
 ##  Need statement
-An indoor sports complex from Hubli requires smart
+An indoor/outdoor sports complex from Hubli requires smart
 equipment to use while conducting sports activity
 ## 1.1 Question and answer
    
