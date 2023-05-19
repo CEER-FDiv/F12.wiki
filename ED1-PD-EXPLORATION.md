@@ -1,6 +1,6 @@
 ##  Need statement
-An indoor/outdoor sports complex from Hubli requires smart
-equipment to use while conducting sports activity
+An indoor/outdoor sports complex from Hubli requires smart equipment to use while conducting sports activity or for the practice session 
+
 ## 1.1 Question and answer
    
 |SL.No|Questions|Answers|Objective/Function/Constraint|
@@ -60,10 +60,10 @@ Design a App controlled sports machine which should be 1.5x1.5x1.5 sqft and the 
 Step 1:Prepare a list of design functions
 |Sl.No|Functions|
 |-----|---------|
-|01|The device should be able to collect the ball |
-|02|The device should be able to cool automatically on heating|
-|03|The parts of the device should be removable|
-|04|The device parts should be clean |
+|01|Collect the ball |
+|02|Cool automatically on heating|
+|03|Removable parts |
+|04|Cleaned parts |
 
 ### 1.5.1 Problem Definition Version  
 
