@@ -5,7 +5,7 @@ equipment to use while conducting sports activity
    
 |SL.No|Questions|Answers|Objective/Function/Constraint|
 |-----|---------|-------|-----------------------------|
-|1|What type of device do you need?|A device which should collect the ping pong balls |
+|1|What type of device do you need?|A device which should collect the ping pong balls | Objective |
 |2|What should be the size of the device?|1.5x1.5x1.5 sqft|Constraint|
 |3|What should be weight of device?|Less than 3.5 kg|Constraint|
 |4|Should it be semiautomatic or fully automatic?|It should be semicontrolled  |Objective|
