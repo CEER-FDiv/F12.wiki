@@ -36,8 +36,11 @@
 |1.|safety             |       6          | It ensures less safety than the datum            |
 |  |Ease of use        |       5          |  It is a device  which is automatic                    |
 |  |Installation       |       4          | It is not a stand alone product as that of datum                             | 
-|  |Space              |        7         |  It takes more place than the second desgin                            |
+|  |Space              |        7         |  It takes more place than the second design                            |
 |  |Cost               |      3          |   It takes more amount than that of datum                            |
+|  |                   |                 |                              |
+|  |                   |                 |                              |
+|  |                   |                 |                              |
 |  |                   |                 |                              |
 |2.|safety            |      9           |  It ensures the safety of user as that of datum  |
 |  |Ease of use        |    7            |   It is semi automatic so that we can control it easily       |
