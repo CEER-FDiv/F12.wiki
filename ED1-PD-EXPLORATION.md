@@ -10,7 +10,7 @@ equipment to use while conducting sports activity
 |3|What should be weight of device?|Less than 3.5 kg|Constraint|
 |4|Should it be semiautomatic or fully automatic?|It should be semicontrolled  |Objective|
 |5|Any specific feature about that equipment |It will be told you prior  |Objective|
-|6| Shall it be remote controlled or app-controlled?|Remote controlled |Function|
+|6| Shall it be remote controlled or app-controlled?|App controlled |Function|
 |7|What will be your budget?|3.5k|Constraint|
 |8|what should  be the lifespan of the machines ?|Atleast 3-4 years |Function|
 |9|Should the machine be user-friendly?|Yes |Objective|
@@ -25,13 +25,13 @@ equipment to use while conducting sports activity
 |03|Position|it should be portable |
 |04|Cost |Machine should be built with minimum budget|
 |05|Materials to be used |Materials used to build, must be safe and light weight |
-|06|No of operations|The machine should work fine for at least 8 to 10 attempts|
+|06|No of operations |The machine should work fine for at least 8 to 10 attempts|
 
 ### 1.3 Identifying Clients Objectives:
 Prepare a list of Design Objectives.
 |SR.NO|Objectives|
 |-----|----------|
-|01|Machine should be Remote controlled |
+|01|Machine should be App controlled |
 |02|Machine should be able to run on batteries|
 |03|Machine should be portable |
 |04|Machine should be built in low budget |
@@ -39,7 +39,7 @@ Prepare a list of Design Objectives.
 |06|Machine should be able to collect the ball |
 
 ### 1.3.1  Problem definition version 
- A sports complex from Hubli requires a Remote controlled portable smart device to conduct sports activities, machine should be light weight and easy to understand by users and should be safe to user .
+ A sports complex from Hubli requires a App controlled portable smart device to conduct sports activities, machine should be light weight and easy to understand by users and should be safe to user .
 
 
 ### 1.4 Identify constraints
@@ -54,7 +54,7 @@ Step 1:Prepare a list of design constraints
 |06|The device should last at least 3-4 years|
 
 ### 1.4.1   Problem definition version 
-Design a Remote controlled sports machine which should be 1.5x1.5x1.5 sqft and the weight should be less than 3.5 Kg. The machine battery should last for atleast 3 hours and the collector should able to collect the balls  and the overall cost of the machine should not exceed 3k.
+Design a App controlled sports machine which should be 1.5x1.5x1.5 sqft and the weight should be less than 3.5 Kg. The machine battery should last for atleast 3 hours and the collector should able to collect the balls  and the overall cost of the machine should not exceed 3k.
 
 ### 1.5 Establish Functions
 Step 1:Prepare a list of design functions
