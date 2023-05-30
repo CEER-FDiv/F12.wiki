@@ -47,14 +47,14 @@ Step 1:Prepare a list of design constraints
 |Sl.No|Constraints|
 |-----|-----------|
 |01|Maximum size of the device should be 1.5 ft x 1.5 ft x 1.5 ft |
-|02|The cost of the machine should be between 1k and 2k |
+|02|The cost of the machine should be between 3.5k and 4k |
 |03|The machine should be able to store 20 balls|
 |04|Machine should be durable for 8 to 10 uses.|
 |05|Maximum noise level produced by the machine should be below 30-40 decibels|
 |06|The device should last at least 3-4 years|
 
 ### 1.4.1   Problem definition version 
-Design a App controlled sports machine which should be 1.5x1.5x1.5 sqft and the weight should be less than 3.5 Kg. The machine battery should last for atleast 3 hours and the collector should able to collect the balls  and the overall cost of the machine should not exceed 3k.
+Design a App controlled sports machine which should be 1.5x1.5x1.5 sqft and the weight should be less than 3.5 Kg. The machine battery should last for atleast 3 hours and the collector should able to collect the balls  and the overall cost of the machine should not exceed 4k.
 
 ### 1.5 Establish Functions
 Step 1:Prepare a list of design functions
@@ -62,8 +62,8 @@ Step 1:Prepare a list of design functions
 |-----|---------|
 |01|Collect the ball |
 |02|Cool automatically on heating|
-|03|Removable parts |
-|04|Cleaned parts |
+|03|Pick the ball  |
+|04|Count the balls |
 
 ### 1.5.1 Problem Definition Version  
 
