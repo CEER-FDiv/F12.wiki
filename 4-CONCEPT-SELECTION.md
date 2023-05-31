@@ -1,4 +1,4 @@
-### 3.1 Ratings
+### 4.1 Ratings
 | Objectives | Weights |
 |------------|---------|
 | Safety     |     8    |
@@ -12,7 +12,7 @@
 |  Cost       |     4    |
 |       |         |
 
-### 3.2 Selection of Design/concept 
+### 4.2 Selection of Design/concept 
 | Design Objectives | Weights | Design 1 | Design 2 | Design 3 |
 |-------------------|---------|----------|----------|----------|
 | Safety            |   8      |  -        |   +       |  DATUM        | 
@@ -30,7 +30,7 @@
 
 
 
-### 3.3 Task Justification:
+### 4.3 Task Justification:
 | Design No.| Objective | Score Allocated | Justification for the score |
 |-----------|-----------|-----------------|-----------------------------|
 |1.|safety             |       6          | It ensures less safety than the datum            |
@@ -61,7 +61,7 @@
 |  | Aesthetics         |             0    |                                |  
 |  | portability        |              0   |                                |
 
-### 3.4 Selected concept : 
+### 4.4 Selected concept : 
 
 ![WhatsApp Image 2023-05-11 at 7 39 01 PM](https://github.com/CEER-FDiv/F12/assets/131294001/071b08ee-5b92-423e-948e-2572c8656012)
 
