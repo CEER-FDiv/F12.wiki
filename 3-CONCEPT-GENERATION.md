@@ -1,4 +1,4 @@
-### 2.1 Establishing Functions 
+### 3.1 Establishing Functions 
 
 | SL no | Functions from User Perspective | Functions from Designer perspective |
 |-------|---------------------------------|-------------------------------------|
@@ -15,7 +15,7 @@
 |11| What is the battery life | It runs up to 10 times collections after every full charge |
 
 
-### 2.2 Function tree
+### 3.2 Function tree
 
 ![image](https://user-images.githubusercontent.com/131294001/236488577-87f69b01-9366-47a8-822f-7f90936a598c.png)
 
@@ -30,7 +30,7 @@
 
 
 
-### 2.3 Morphologiacal chart 
+### 3.3 Morphologiacal chart 
 
 |SI No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4 |
 |-------|--------------|---------|---------|---------|---------|
@@ -39,7 +39,7 @@
 |3|Storage Mode |Ball hopper<img src="https://github.com/CEER-FDiv/F12/assets/131421251/b3d2dda3-2416-4b28-9ee4-3fd0f67f5c5f" lenght="130" width="130">|Empty container<img src="https://github.com/CEER-FDiv/F12/assets/131421251/d053f8fa-48ba-4595-ac57-3c22ce3aa9c3.jpg" lenght="130" width="130">|series ball storage<img src="https://github.com/CEER-FDiv/F12/assets/131421251/1daa05d9-41b5-490b-88da-c055888daaaf" lenght="130" width="130">|square shaped vessel<img src="https://github.com/CEER-FDiv/F12/assets/131421251/a5b08847-670d-452d-bc3e-e2ada87863aa.jpg" lenght="130" width="130">|
 |4|Ball handling Mode |Robotic arm<img src="https://github.com/CEER-FDiv/F12/assets/131421251/7b6a71df-5d2b-4c9b-9f3d-cc38b22f4481.jpg" lenght="130" width="130">|Scoop<img src="https://github.com/CEER-FDiv/F12/assets/131421251/8d3ceb53-4865-42e9-b667-2e9a6ec3774c.jpg" lenght="130" width="130">|Vacuum<img src="https://github.com/CEER-FDiv/F12/assets/131421251/a984bbbd-96a0-48ee-af93-737e0eac4730.jpg" lenght="130" width="130">|Net<img src="https://github.com/CEER-FDiv/F12/assets/131421251/2d5ba28f-5a40-4e39-8d54-4491f0c67cf1.jpg" lenght="130" width="130">|
 
-### 2.4 Concept generation 
+### 3.4 Concept generation 
 
 
 Concept 01 : Somnath's concept 
