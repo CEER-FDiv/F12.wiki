@@ -7,7 +7,7 @@
 
 
 
-### 4.2 : Subsystem list 
+### 5.2 : Subsystem list 
 |SL.NO.|Subsystem|
 |------|--------|
 |1|Sensing unit|
