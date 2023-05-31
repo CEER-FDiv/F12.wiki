@@ -1,25 +1,31 @@
-## 1.Ice Breaking
-|Ice Breaking|
+## 1.1 Ice Breaking
+|     1     |
 |------------|
 ||
 
+## 1.2 Airplane
 
-## 2.Car Model making
+|   1    |    2    |
+|--------|---------|
+|||
+
+
+## 1.3 Car Model making
 |   1    |    2    |   3     |   4    |
 |--------|---------|---------|--------|
 |||||
 
-## 3.Four Bar Mechanism
+## 1.4 Four Bar Mechanism
 |    1   |   2     |     3   |   4    |
 |--------|---------|---------|--------|
 |||||
 
-## 4.Catapult/Launcher
+## 1.6 Catapult/Launcher
 |   1    |    2    |     3   |    4   |
 |--------|---------|---------|--------|
 |||||
 
-## 5.IR sensors/DC motor/SERVO motor 
+## 1.7 IR sensors/DC motor/SERVO motor 
 |    1   |    2    |   3     |    4    |    5    |     6     |    7     |
 |--------|---------|---------|---------|---------|-----------|----------|
 ||||||||
