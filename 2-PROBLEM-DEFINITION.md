@@ -1,7 +1,7 @@
 ##  Need statement
 An indoor/outdoor sports complex from Hubli requires smart equipment to use while conducting sports activity or for the practice session 
 
-## 1.1 Question and answer
+## 2.1 Question and answer
    
 |SL.No|Questions|Answers|Objective/Function/Constraint|
 |-----|---------|-------|-----------------------------|
@@ -17,7 +17,7 @@ An indoor/outdoor sports complex from Hubli requires smart equipment to use whil
 |10|What type of material you will use for making equipment ?|We will use wood ,metal, plastics and fibre.|Objective|
 
 
-### 1.2 Basic survey and requirements
+### 2.2 Basic survey and requirements
 |SR.NO|Observation from survey|Requirements|
 |-----|-----------------------|------------|
 |01|Machine|it should be remote controlled |
@@ -27,7 +27,7 @@ An indoor/outdoor sports complex from Hubli requires smart equipment to use whil
 |05|Materials to be used |Materials used to build, must be safe and light weight |
 |06|No of operations |The machine should work fine for at least 8 to 10 attempts|
 
-### 1.3 Identifying Clients Objectives:
+### 2.3 Identifying Clients Objectives:
 Prepare a list of Design Objectives.
 |SR.NO|Objectives|
 |-----|----------|
@@ -38,11 +38,11 @@ Prepare a list of Design Objectives.
 |05|Machine should be made with safe and light weight |
 |06|Machine should be able to collect the ball |
 
-### 1.3.1  Problem definition version 
+### 2.3.1  Problem definition version 
  A sports complex from Hubli requires a App controlled portable smart device to conduct sports activities, machine should be light weight and easy to understand by users and should be safe to user .
 
 
-### 1.4 Identify constraints
+### 2.4 Identify constraints
 Step 1:Prepare a list of design constraints
 |Sl.No|Constraints|
 |-----|-----------|
@@ -53,10 +53,10 @@ Step 1:Prepare a list of design constraints
 |05|Maximum noise level produced by the machine should be below 30-40 decibels|
 |06|The device should last at least 3-4 years|
 
-### 1.4.1   Problem definition version 
+### 2.4.1   Problem definition version 
 Design a App controlled sports machine which should be 1.5x1.5x1.5 sqft and the weight should be less than 3.5 Kg. The machine battery should last for atleast 3 hours and the collector should able to collect the balls  and the overall cost of the machine should not exceed 4k.
 
-### 1.5 Establish Functions
+### 2.5 Establish Functions
 Step 1:Prepare a list of design functions
 |Sl.No|Functions|
 |-----|---------|
@@ -65,7 +65,7 @@ Step 1:Prepare a list of design functions
 |03|Pick the ball  |
 |04|Count the balls |
 
-### 1.5.1 Problem Definition Version  
+### 2.5.1 Problem Definition Version  
 
 The ping pong collector machine should be designed to accurately and efficiently collect ping pong balls from the playing area while ensuring hygienic conditions. It should be portable, allowing for easy movement and setup in various ping pong playing environments. The machine must have user-friendly controls and operation, requiring minimal training to use effectively. It should have a compact design, not exceeding a certain volume, to ensure easy storage and transportation.
 
