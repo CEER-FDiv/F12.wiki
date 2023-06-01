@@ -28,7 +28,7 @@
 ## 1.7 IR sensors/DC motor/SERVO motor 
 |    1   |    2    |   3     |    4    |    5    |     6     |    7     |
 |--------|---------|---------|---------|---------|-----------|----------|
-||||||||
+|![AnyConv com__3ce0490f-6326-460d-86aa-06cc168d28ec](https://github.com/CEER-FDiv/F12/assets/131421344/2ca2ef4c-b5e9-45a5-8186-33f8eb66ff07)|![AnyConv com__f459a545-f76a-488d-b0ea-1b72c02bb682](https://github.com/CEER-FDiv/F12/assets/131421344/5aabfde0-4f31-473f-b19b-bfbc129fd36c)|![AnyConv com__68884173-5643-4213-aa43-52a09e5599e1](https://github.com/CEER-FDiv/F12/assets/131421344/3a0c306c-4d55-4b1f-b67f-303763670faa)|![AnyConv com__3cf3ad2e-13e8-4c15-bef6-f7473b3f76d6](https://github.com/CEER-FDiv/F12/assets/131421344/790f68b2-5b77-40a9-93a0-d848a653b24d)|![AnyConv com__0a72712f-bd06-41ca-84ba-b1e701812387 (1)](https://github.com/CEER-FDiv/F12/assets/131421344/0272aab0-c34f-4152-802b-bf037f8c89bf)|![AnyConv com__caa3fbdd-b82e-4361-8775-a79c82cde55e](https://github.com/CEER-FDiv/F12/assets/131421344/edf2a013-8c9e-4fc0-aa37-f9cade7e65a4)|![AnyConv com__3baeb33a-da8d-4edd-b935-7f590f0a4878](https://github.com/CEER-FDiv/F12/assets/131421344/c2f4524c-42b7-4d58-a7da-7cfc4e5438d4)|
 
 
 
