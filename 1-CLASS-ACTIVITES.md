@@ -13,7 +13,8 @@
 ## 1.3 Car Model making
 |   1    |    2    |   3     |   4    |
 |--------|---------|---------|--------|
-|||||
+|
+![image](https://github.com/CEER-FDiv/F12/assets/131421344/edbf7396-6854-4cd6-a5ef-08f77bdb5d7e)||||
 
 ## 1.4 Four Bar Mechanism
 |    1   |   2     |     3   |   4    |
