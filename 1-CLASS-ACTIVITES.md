@@ -18,7 +18,7 @@
 ## 1.4 Four Bar Mechanism
 |    1   |   2     |     3   |   4    |
 |--------|---------|---------|--------|
-|||||
+|![AnyConv com__7b4429cc-c8cc-4063-943c-9a0e2193ec70](https://github.com/CEER-FDiv/F12/assets/131421344/4d46ab4e-cce3-4685-a446-185281a91201)|![AnyConv com__27f346c4-3365-4a52-ac25-b4ed1a38cf58](https://github.com/CEER-FDiv/F12/assets/131421344/2da39d44-f583-48fb-932a-076d500c3f29)|![AnyConv com__2543e446-f15b-4eef-9160-e82d33e9a42c](https://github.com/CEER-FDiv/F12/assets/131421344/8db1916a-496e-4af3-a760-1026be72046d)|![AnyConv com__37a26188-c538-4645-b6a6-6f934485038d](https://github.com/CEER-FDiv/F12/assets/131421344/b2a57cec-46a7-4dc6-8039-0c3a2b36ef38)|
 
 ## 1.6 Catapult/Launcher
 |   1    |    2    |     3   |    4   |
