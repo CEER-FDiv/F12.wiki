@@ -40,6 +40,27 @@
 |4|Ball handling Mode |Robotic arm<img src="https://github.com/CEER-FDiv/F12/assets/131421251/7b6a71df-5d2b-4c9b-9f3d-cc38b22f4481.jpg" lenght="130" width="130">|Scoop<img src="https://github.com/CEER-FDiv/F12/assets/131421251/8d3ceb53-4865-42e9-b667-2e9a6ec3774c.jpg" lenght="130" width="130">|Vacuum<img src="https://github.com/CEER-FDiv/F12/assets/131421251/a984bbbd-96a0-48ee-af93-737e0eac4730.jpg" lenght="130" width="130">|Net<img src="https://github.com/CEER-FDiv/F12/assets/131421251/2d5ba28f-5a40-4e39-8d54-4491f0c67cf1.jpg" lenght="130" width="130">|
 |5|Motion|DC Motor![dc](https://github.com/CEER-FDiv/F10/assets/131390087/1957349b-f2f6-4659-8e90-07617fa9cdd5)|AC Motor![ac motor](https://github.com/CEER-FDiv/F10/assets/131390087/689d1e8c-92e8-440e-8e55-934bbe418ba5)|Stepper Motor![stepper](https://github.com/CEER-FDiv/F10/assets/131390087/90d92db0-3859-47d5-8f16-8a1ade802fab)|Servo Motor![servo](https://github.com/CEER-FDiv/F10/assets/131390087/1437ce98-ba40-46e6-aa89-b0e3bb1e8471)|
 |6|Movement|Rear wheel drive![rear wheel](https://github.com/CEER-FDiv/F10/assets/131390087/9dba3f92-c7b6-4100-8092-ba80dfe4f019)|Front wheel drive![front wheel](https://github.com/CEER-FDiv/F10/assets/131390087/62acfa05-b289-4e0b-b718-c630d2ed4a8f)|All wheel drive![all wheel](https://github.com/CEER-FDiv/F10/assets/131390087/a06a2807-6da8-4724-9345-3b3f96229efb)||
+|7|Signal indication|Buzzer![buzzer](https://github.com/CEER-FDiv/F10/assets/131390087/ae2a9cc2-2917-4a22-8129-36aec4a4f9d6)|LED lights![led](https://github.com/CEER-FDiv/F10/assets/131390087/fadf0c10-d551-4b91-b977-aa567e94eef6)|Speaker![speaker](https://github.com/CEER-FDiv/F10/assets/131390087/b7684a87-3a09-4bea-915e-63b777ee5aaf)|LED screen display![led screen display](https://github.com/CEER-FDiv/F10/assets/131390087/aa0f8113-4119-402e-aa08-94d77910f143)|
+|8|Power storage|Zinc carbon battery![zinc](https://github.com/CEER-FDiv/F10/assets/131390087/a4abce32-f51d-4b1f-a224-d6d19717de54)|Lithium ion battery![lithium](https://github.com/CEER-FDiv/F10/assets/131390087/a855489b-889f-402c-9cc6-d1193c41e8e0)|Ni MH battery![ni mh battery](https://github.com/CEER-FDiv/F10/assets/131390087/ceb151b4-d895-416f-87d0-de45e06525a9)|M Cl Battery![ni cl](https://github.com/CEER-FDiv/F10/assets/131390087/bfe56e81-6a35-4b99-bfd0-426ed2f2c25f)|
+|9|Control|App![app](https://github.com/CEER-FDiv/F10/assets/131390087/23082bdd-0ec4-4751-b2cd-e1fb08358d5e)|Remote control![remote](https://github.com/CEER-FDiv/F10/assets/131390087/644cb149-05c8-4a25-b2d3-68223b8a0d28)|Automated![automated](https://github.com/CEER-FDiv/F10/assets/131390087/b06ee4c7-7e4d-43b3-aba7-27e72ada6fb6)||
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ### 3.4 Concept generation 
 
 
