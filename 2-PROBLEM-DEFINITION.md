@@ -69,8 +69,15 @@ Step 1:Prepare a list of design functions
 
 The ping pong collector machine should be designed to accurately and efficiently collect ping pong balls from the playing area while ensuring hygienic conditions. It should be portable, allowing for easy movement and setup in various ping pong playing environments. The machine must have user-friendly controls and operation, requiring minimal training to use effectively. It should have a compact design, not exceeding a certain volume, to ensure easy storage and transportation.
 
-
-
+### 2.6 Problem definition Version 
+The problem at hand is to design and develop a ping pong ball collector system that efficiently collects and gathers ping pong balls from a designated area. The system should be capable of autonomously navigating the playing area, identifying and locating ping pong balls, and safely collecting them without causing any damage or disturbance to the balls or the surrounding environment. <br>
+Collection Efficiency <br>
+Safe Handling <br>
+Adaptability <br>
+Capacity and Storage <br>
+Maintenance and Durability <br>
+Cost and Scalability <br>
+The ping pong ball collector system aims to provide an efficient, reliable, and user-friendly solution for collecting ping pong balls, ultimately enhancing the experience of players and reducing the manual effort involved in ball retrieval
 
  
 
