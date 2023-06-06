@@ -66,7 +66,9 @@
 ![WhatsApp Image 2023-05-11 at 7 39 01 PM](https://github.com/CEER-FDiv/F12/assets/131294001/071b08ee-5b92-423e-948e-2572c8656012)
 
 
-Justification : We choosed this concept this because we it was more efficient than other means 
+### Justification :
+We choosed this concept because we think it is  more efficient than other means , i.e <br>
+Firstly it will be app controlled which will be controlled by the app , It will collect the Ping pong ball through the means of vaccum present in the machine and it will be stored in the container which will be empty .It will collect the Ping pong ball by not harming the environment i.e Userfriendly .  Secondly it will run on the power source i.e Battery  . Basically it will move in forward , reverse , right or left direction i.e it can move in 360°, all direction to colllect the Ping pong ball .
 
 
 
