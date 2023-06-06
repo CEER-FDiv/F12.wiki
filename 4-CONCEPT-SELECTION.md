@@ -42,6 +42,7 @@
 |  |  Maintenance      |                 |   It is bit complicated than datum                            |
 |  | Aesthetics        |                 |   It has complex design                           |
 |  | portability       |                 |   Its not that much portable                           |
+|   |                  |                 |                                               |
 |2.|safety            |      9           |  It ensures the safety of user as that of datum  |
 |  |Ease of use        |    7            |   It is semi automatic so that we can control it easily       |
 |  |Installation       |    7           |    It is stand alone product       |
@@ -51,6 +52,7 @@
 |  |  Maintenance       |      7         |    This device is easy to maintain                           |
 |  | Aesthetics        |        7         |  It has simple and cool design                            |
 |  | portability      |        6         |     It has compact structure   so it easily portable                      |
+|   |                  |                 |                                               |
 |3.|safety              |      0           |                                | 
 |  |Ease of use         |       0          |                                | 
 |  |Installation        |        0         |                                |
@@ -60,6 +62,7 @@
 |  |  Maintenance       |            0     |                                |
 |  | Aesthetics         |             0    |                                |  
 |  | portability        |              0   |                                |
+|   |                  |                 |                                               |
 
 ### 4.4 Selected concept : 
 
