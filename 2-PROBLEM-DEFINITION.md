@@ -63,7 +63,7 @@ Step 1:Prepare a list of design functions
 |01|Collect the ball |
 |02|Cool automatically on heating|
 |03|Pick the ball  |
-|04|Count the balls |
+|04|Sense the balls |
 
 ### 2.5.1 Problem Definition Version  
 
