@@ -38,10 +38,10 @@
 |  |Installation       |       4          | It is not a stand alone product as that of datum                             | 
 |  |Space              |       6         |  It takes more place than the second design                            |
 |  |Cost               |      3          |   It takes more amount than that of datum                            |
-|  |User friendly      |      7           |  It is bit complicated than datum                         |
-|  |  Maintenance      |                 |                              |
-|  | Aesthetics        |                 |                              |
-|  | portability       |                 |                              |
+|  |User friendly      |      7           |   It is not easy to work with                         |
+|  |  Maintenance      |                 |   It is bit complicated than datum                            |
+|  | Aesthetics        |                 |   It has complex design                           |
+|  | portability       |                 |   Its not that much portable                           |
 |2.|safety            |      9           |  It ensures the safety of user as that of datum  |
 |  |Ease of use        |    7            |   It is semi automatic so that we can control it easily       |
 |  |Installation       |    7           |    It is stand alone product       |
