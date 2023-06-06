@@ -12,7 +12,7 @@
 |  Cost       |     4    |
 |       |         |
 
-### 4.2 Selection of Design/concept 
+### 4.2 Selection of Design/concept/Pugh chart
 | Design Objectives | Weights | Design 1 | Design 2 | Design 3 |
 |-------------------|---------|----------|----------|----------|
 | Safety            |   8      |  -        |   +       |  DATUM        | 
