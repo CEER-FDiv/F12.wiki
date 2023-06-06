@@ -13,7 +13,8 @@
 |1|Sensing unit|
 |2|Identification unit|
 |3|Storage unit|
-|4|Ball handling unit|
+|4|Mobility unit|
+|5|Control unit|
 
 
 
