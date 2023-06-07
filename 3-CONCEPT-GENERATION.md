@@ -43,23 +43,7 @@
 |7|Signal indication|Buzzer![buzzer](https://github.com/CEER-FDiv/F10/assets/131390087/ae2a9cc2-2917-4a22-8129-36aec4a4f9d6)|LED lights![led](https://github.com/CEER-FDiv/F10/assets/131390087/fadf0c10-d551-4b91-b977-aa567e94eef6)|Speaker![speaker](https://github.com/CEER-FDiv/F10/assets/131390087/b7684a87-3a09-4bea-915e-63b777ee5aaf)|LED screen display![led screen display](https://github.com/CEER-FDiv/F10/assets/131390087/aa0f8113-4119-402e-aa08-94d77910f143)|
 |8|Power storage|Zinc carbon battery![zinc](https://github.com/CEER-FDiv/F10/assets/131390087/a4abce32-f51d-4b1f-a224-d6d19717de54)|Lithium ion battery![lithium](https://github.com/CEER-FDiv/F10/assets/131390087/a855489b-889f-402c-9cc6-d1193c41e8e0)|Ni MH battery![ni mh battery](https://github.com/CEER-FDiv/F10/assets/131390087/ceb151b4-d895-416f-87d0-de45e06525a9)|M Cl Battery![ni cl](https://github.com/CEER-FDiv/F10/assets/131390087/bfe56e81-6a35-4b99-bfd0-426ed2f2c25f)|
 |9|Control|App![app](https://github.com/CEER-FDiv/F10/assets/131390087/23082bdd-0ec4-4751-b2cd-e1fb08358d5e)|Remote control![remote](https://github.com/CEER-FDiv/F10/assets/131390087/644cb149-05c8-4a25-b2d3-68223b8a0d28)|Automated![automated](https://github.com/CEER-FDiv/F10/assets/131390087/b06ee4c7-7e4d-43b3-aba7-27e72ada6fb6)||
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+|10|Charging module|Solar panels![solar panel](https://github.com/CEER-FDiv/F10/assets/131390087/a5fc5cdd-0492-4087-bc07-02c52514ec3f)|USB port![usb port](https://github.com/CEER-FDiv/F10/assets/131390087/59e8dc28-ebf3-49d2-bba2-18d82905d68e)|AC adapter![ac adap](https://github.com/CEER-FDiv/F10/assets/131390087/630094dc-ba30-4328-a567-8ae69c9f1b57)||
 
 ### 3.4 Concept generation 
 
