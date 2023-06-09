@@ -17,8 +17,7 @@
 
 ### 3.2 Function tree
 
-![image](https://user-images.githubusercontent.com/131294001/236488577-87f69b01-9366-47a8-822f-7f90936a598c.png)
-
+![Screenshot (5)](https://github.com/CEER-FDiv/F12/assets/131421251/85a12907-7592-470f-9ac5-b040b74faa46)
 
 
 
