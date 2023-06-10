@@ -20,9 +20,9 @@ An indoor/outdoor sports complex from Hubli requires smart equipment to use whil
 ### 2.2 Basic survey and requirements
 |SR.NO|Observation from survey|Requirements|
 |-----|-----------------------|------------|
-|01|Machine|it should be app controlled |
+|01|Machine|It should be app controlled |
 |02|Power source |Battery|
-|03|Position|it should be portable |
+|03|Position|It should be portable |
 |04|Cost |Machine should be built with minimum budget|
 |05|Materials to be used |Materials used to build, must be safe and light weight |
 |06|No of operations |The machine should work fine for at least 8 to 10 attempts|
@@ -48,7 +48,7 @@ Step 1:Prepare a list of design constraints
 |-----|-----------|
 |01|Maximum size of the device should be 1.5 ft x 1.5 ft x 1.5 ft |
 |02|The cost of the machine should be between 3.5k and 4k |
-|03|The machine should be able to store 20 balls|
+|03|The machine should be able to store 5-10 balls|
 |04|Machine should be durable for 8 to 10 uses.|
 |05|Maximum noise level produced by the machine should be below 30-40 decibels|
 |06|The device should last at least 3-4 years|
@@ -60,9 +60,9 @@ Design a App controlled sports machine which should be 1.5x1.5x1.5 sqft and the 
 Step 1:Prepare a list of design functions
 |Sl.No|Functions|
 |-----|---------|
-|01|Collect the ball |
+|01|Collect the balls |
 |02|Cool automatically on heating|
-|03|Pick the ball  |
+|03|Store the balls  |
 |04|Sense the balls |
 
 ### 2.5.1 Problem Definition Version  
