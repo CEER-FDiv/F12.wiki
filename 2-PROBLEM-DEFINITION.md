@@ -20,7 +20,7 @@ An indoor/outdoor sports complex from Hubli requires smart equipment to use whil
 ### 2.2 Basic survey and requirements
 |SR.NO|Observation from survey|Requirements|
 |-----|-----------------------|------------|
-|01|Machine|it should be remote controlled |
+|01|Machine|it should be app controlled |
 |02|Power source |Battery|
 |03|Position|it should be portable |
 |04|Cost |Machine should be built with minimum budget|
