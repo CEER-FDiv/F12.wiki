@@ -9,20 +9,24 @@
 ![ROOFTOP](https://github.com/CEER-FDiv/F12/assets/131421344/8987c982-4537-4f6a-aa7a-6f55c73fbbd5)
 
 ### 6.1.3 Wheel of the machine<br>
-
-![WHEEL](https://github.com/CEER-FDiv/F12/assets/131421344/30c13d2e-9193-466a-88f6-d5145ffd283e)
+|    1    |     2    |     3     |     4     |
+|---------|----------|-----------|------------|
+|![WHEEL](https://github.com/CEER-FDiv/F12/assets/131421344/30c13d2e-9193-466a-88f6-d5145ffd283e)|![Wheel2](https://github.com/CEER-FDiv/F12/assets/131421344/b7a92ea5-b179-432b-956c-99f947b456b4)|![Wheel3](https://github.com/CEER-FDiv/F12/assets/131421344/6fae33a6-40dd-4cce-acd1-039bda35805b)|![Wheel4](https://github.com/CEER-FDiv/F12/assets/131421344/b8388ceb-0e16-402b-a7f6-8067e57c746d)|
 
 ### 6.1.4 Link connecting  rods<br> 
-
-![LINK FOR ROD 1 ](https://github.com/CEER-FDiv/F12/assets/131421344/aa26b4b9-0377-4082-af73-6e6e2e149e8b)
+|      1       |     2      |          3          |         4        |
+|--------------|-------------|---------------------|----------------|
+|![LINK FOR ROD 1 ](https://github.com/CEER-FDiv/F12/assets/131421344/aa26b4b9-0377-4082-af73-6e6e2e149e8b)|![LINK FOR ROD 2](https://github.com/CEER-FDiv/F12/assets/131421344/f16828af-a12b-4ef4-8a4f-15cfa1975dcb)|![LINK FOR ROD 3](https://github.com/CEER-FDiv/F12/assets/131421344/c9726a3b-ecde-48f9-8915-1498913f0cc3)|![LINK FOR ROD 4](https://github.com/CEER-FDiv/F12/assets/131421344/b321bd09-92d6-4300-bef3-9fe09fccda9c)|
 
 ### 6.1.5 Hopper Wheel<br>
-
-![FRONT WHEEL OF HOPPER ](https://github.com/CEER-FDiv/F12/assets/131421344/2bb357e2-9ad4-47c8-bf5e-95f4309adf4c)
+|     1      |       2          |
+|------------|------------------|
+|![FRONT WHEEL OF HOPPER ](https://github.com/CEER-FDiv/F12/assets/131421344/2bb357e2-9ad4-47c8-bf5e-95f4309adf4c)|![2ND WHEEL FOR HOPPER ](https://github.com/CEER-FDiv/F12/assets/131421344/ad4bb4b1-42c7-4bff-a782-4d93b0c3bcf7)|
 
 ### 6.1.6 Link connecting hopper<br> 
-
-![HOPPER LINK 1](https://github.com/CEER-FDiv/F12/assets/131421344/c73dbad7-761c-44b5-a056-0c9f2f7969b1)
+|     1     |       2      |
+|------------|--------------|
+|![HOPPER LINK 1](https://github.com/CEER-FDiv/F12/assets/131421344/c73dbad7-761c-44b5-a056-0c9f2f7969b1)|![HOPPER LINK 2](https://github.com/CEER-FDiv/F12/assets/131421344/77be35c1-eb63-43b4-9674-ed1175e20141)|
 
 ### 6.1.7 Threads for hopper<br> 
 
