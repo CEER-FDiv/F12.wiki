@@ -29,8 +29,9 @@
 |![HOPPER LINK 1](https://github.com/CEER-FDiv/F12/assets/131421344/c73dbad7-761c-44b5-a056-0c9f2f7969b1)|![HOPPER LINK 2](https://github.com/CEER-FDiv/F12/assets/131421344/77be35c1-eb63-43b4-9674-ed1175e20141)|
 
 ### 6.1.7 Threads for hopper<br> 
-
-![THREAD FOR HOPPER ](https://github.com/CEER-FDiv/F12/assets/131421344/6b0f8da2-2e2c-49f2-9120-c456496e8c57)
+|      1       |           2          |
+|----------|------------|
+|![THREAD FOR HOPPER ](https://github.com/CEER-FDiv/F12/assets/131421344/6b0f8da2-2e2c-49f2-9120-c456496e8c57)|![THREADS 10](https://github.com/CEER-FDiv/F12/assets/131421344/4e4c0349-5d54-485e-a91c-96940ad44467)|
 
 
 ### 6.2 Assembly of the machine<br>  
