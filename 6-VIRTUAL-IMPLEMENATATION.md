@@ -14,7 +14,7 @@
 
 ### 6.1.4 Link connecting  rods<br> 
 
-![ROD FOR LINKS ](https://github.com/CEER-FDiv/F12/assets/131421344/3c8ca07b-58c1-4dd5-a9d0-041065784b7c)
+![LINK FOR ROD 1 ](https://github.com/CEER-FDiv/F12/assets/131421344/aa26b4b9-0377-4082-af73-6e6e2e149e8b)
 
 ### 6.1.5 Hopper Wheel<br>
 
@@ -22,9 +22,9 @@
 
 ### 6.1.6 Link connecting hopper<br> 
 
-![LINK FOR HOPPER ](https://github.com/CEER-FDiv/F12/assets/131421344/057a3c39-7540-4c01-ae84-456bd360ad8a)
+![HOPPER LINK 1](https://github.com/CEER-FDiv/F12/assets/131421344/c73dbad7-761c-44b5-a056-0c9f2f7969b1)
 
-### 6.1.7 Threads for hopper 
+### 6.1.7 Threads for hopper<br> 
 
 ![THREAD FOR HOPPER ](https://github.com/CEER-FDiv/F12/assets/131421344/6b0f8da2-2e2c-49f2-9120-c456496e8c57)
 
