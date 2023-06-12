@@ -1,5 +1,5 @@
 ### 6.1 3D-Model
-Parts of the machine <br>
+### Parts of the machine <br>
 ### 6.1.1 Base of the machine<br>
  
 ![BASE ](https://github.com/CEER-FDiv/F12/assets/131421344/cc1f697a-8f4c-42ea-a0ed-34832ea8b429)
