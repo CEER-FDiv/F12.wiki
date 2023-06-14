@@ -39,10 +39,10 @@
 |--------|---------|---------|--------|---------|
 |![WhatsApp Image 2023-06-09 at 16 45 55](https://github.com/CEER-FDiv/F12/assets/131421344/f69ec07d-0737-4f37-94bd-cf34a732fe42)|![WhatsApp Image 2023-06-09 at 16 45 56](https://github.com/CEER-FDiv/F12/assets/131421344/c12a3afe-b27c-4408-bc35-f80722d58499)|![WhatsApp Image 2023-06-09 at 16 45 567](https://github.com/CEER-FDiv/F12/assets/131421344/5557b8ac-01bf-4ded-85d7-88d8c04ccba8)|![WhatsApp Image 2023-06-09 at 16 45 568](https://github.com/CEER-FDiv/F12/assets/131421344/c4ea7086-5703-4ffc-a329-87495201354e)|![WhatsApp Image 2023-06-09 at 16 45 5789](https://github.com/CEER-FDiv/F12/assets/131421344/ef8a0f84-5118-4ac9-874e-33539a633a3c)|
 ### 1.10 App build 
-|   1    |    2     |   3     |    4    |     5    |     6    |
-|--------|----------|---------|---------|----------|----------|
-|||||||
+|   1    |    2     |   3     |    4    |
+|--------|----------|---------|---------|
+|![WhatsApp Image 2023-06-14 at 15 41 48](https://github.com/CEER-FDiv/F12/assets/131421344/2493b20d-e82a-4d45-8beb-65721b3ca36d)|![WhatsApp Image 2023-06-14 at 20 19 49](https://github.com/CEER-FDiv/F12/assets/131421344/563963aa-9ee1-4a9d-bc18-0114f749c1f7)|![WhatsApp Image 2023-06-14 at 20 11 09](https://github.com/CEER-FDiv/F12/assets/131421344/07011e04-e0f8-4ef3-8244-4beafc933ca5)|![WhatsApp Image 2023-06-14 at 20 19 48](https://github.com/CEER-FDiv/F12/assets/131421344/a8e16b79-04fd-42b9-8403-99f5d72ff0c9)|
 ### 1.11 Servo motor and stepper motor angle with app 
-|   1   |    2   |   3   |   
-|---------|------|--------|
-|||
+|   1   |    2   |   3   |   4    |
+|---------|------|--------|-------|
+|![WhatsApp Image 2023-06-14 at 15 41 472](https://github.com/CEER-FDiv/F12/assets/131421344/f4f0378b-7d95-4d16-b020-542496a03637)|![WhatsApp Image 2023-06-14 at 15 41 47](https://github.com/CEER-FDiv/F12/assets/131421344/0ee0ddec-d6a2-4455-8a22-3f0cc3aa5bf8)|![WhatsApp Image 2023-06-14 at 20 10 35](https://github.com/CEER-FDiv/F12/assets/131421344/18ddb521-b2af-4ae4-b73e-e5883ee7d777)|![WhatsApp Image 2023-06-14 at 20 11 092](https://github.com/CEER-FDiv/F12/assets/131421344/3bf9d379-c807-45cd-abd7-ec345c2b9f80)|
