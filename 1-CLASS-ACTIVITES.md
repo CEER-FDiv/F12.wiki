@@ -39,7 +39,7 @@
 |--------|---------|---------|--------|---------|
 |![WhatsApp Image 2023-06-09 at 16 45 55](https://github.com/CEER-FDiv/F12/assets/131421344/f69ec07d-0737-4f37-94bd-cf34a732fe42)|![WhatsApp Image 2023-06-09 at 16 45 56](https://github.com/CEER-FDiv/F12/assets/131421344/c12a3afe-b27c-4408-bc35-f80722d58499)|![WhatsApp Image 2023-06-09 at 16 45 567](https://github.com/CEER-FDiv/F12/assets/131421344/5557b8ac-01bf-4ded-85d7-88d8c04ccba8)|![WhatsApp Image 2023-06-09 at 16 45 568](https://github.com/CEER-FDiv/F12/assets/131421344/c4ea7086-5703-4ffc-a329-87495201354e)|![WhatsApp Image 2023-06-09 at 16 45 5789](https://github.com/CEER-FDiv/F12/assets/131421344/ef8a0f84-5118-4ac9-874e-33539a633a3c)|
 ### 1.10 App build 
-|   1    |    2     |   3     |    4    |     5    |
-|--------|----------|---------|---------|----------|
-|![WhatsApp Image 2023-06-14 at 15 14 49](https://github.com/CEER-FDiv/F12/assets/131421344/ed870989-c5b7-40a8-a3eb-68295f55198e)|![WhatsApp Image 2023-06-14 at 15 14 500](https://github.com/CEER-FDiv/F12/assets/131421344/00511295-66fd-4c61-88a2-9fde07d04a9e)|![WhatsApp Image 2023-06-14 at 15 14 50](https://github.com/CEER-FDiv/F12/assets/131421344/22ca840f-b6c1-48c2-9f8b-75f76767eea2)|![WhatsApp Image 2023-06-14 at 15 14 51](https://github.com/CEER-FDiv/F12/assets/131421344/956d233f-6b11-4029-a9de-a04ea733dc91)|![WhatsApp Image 2023-06-14 at 15 23 32](https://github.com/CEER-FDiv/F12/assets/131421344/b9d8f7ec-a982-45f3-bbae-dfe39c8ce194)|
+|   1    |    2     |   3     |    4    |     5    |     6    |
+|--------|----------|---------|---------|----------|----------|
+|||||||
 
