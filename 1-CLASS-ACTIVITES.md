@@ -47,8 +47,10 @@
 |---------|------|--------|-------|
 |![WhatsApp Image 2023-06-14 at 15 41 472](https://github.com/CEER-FDiv/F12/assets/131421344/f4f0378b-7d95-4d16-b020-542496a03637)|![WhatsApp Image 2023-06-14 at 15 41 47](https://github.com/CEER-FDiv/F12/assets/131421344/0ee0ddec-d6a2-4455-8a22-3f0cc3aa5bf8)|![WhatsApp Image 2023-06-14 at 20 10 35](https://github.com/CEER-FDiv/F12/assets/131421344/18ddb521-b2af-4ae4-b73e-e5883ee7d777)|![WhatsApp Image 2023-06-14 at 20 11 092](https://github.com/CEER-FDiv/F12/assets/131421344/3bf9d379-c807-45cd-abd7-ec345c2b9f80)|
 
-
-
+### 1.12 Robot bot 
+|  1    |   2      |     3    |   4      |    5       |     6   |    7      |   |
+|-------|----------|----------|----------|------------|---------|-----------|---|
+|![WhatsApp Image 2023-06-16 at 15 48 59](https://github.com/CEER-FDiv/F12/assets/131421344/94e801e4-3f5e-4a99-93e3-b15db91d9bf9)|![WhatsApp Image 2023-06-16 at 15 49 00](https://github.com/CEER-FDiv/F12/assets/131421344/9f2a7330-faa5-4a05-ad98-68d688a5b23d)|![WhatsApp Image 2023-06-16 at 15 35 11](https://github.com/CEER-FDiv/F12/assets/131421344/065daa44-1b43-4e15-b91e-7966cec4675c)|![WhatsApp Image 2023-06-16 at 15 35 10](https://github.com/CEER-FDiv/F12/assets/131421344/963ff80d-368a-4e94-bf92-fdcfc7dee00c)|![WhatsApp Image 2023-06-16 at 15 35 13](https://github.com/CEER-FDiv/F12/assets/131421344/c47a201c-840a-4271-95aa-ce8c5a9f00d5)|![WhatsApp Image 2023-06-16 at 15 35 12](https://github.com/CEER-FDiv/F12/assets/131421344/e902e66e-07b6-4348-8ab5-9f301f417330)|![WhatsApp Image 2023-06-16 at 15 35 14](https://github.com/CEER-FDiv/F12/assets/131421344/493085ce-4267-4c10-b6be-837dbe250e35)|
 
 
 
