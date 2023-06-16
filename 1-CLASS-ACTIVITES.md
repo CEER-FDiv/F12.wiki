@@ -46,3 +46,12 @@
 |   1   |    2   |   3   |   4    |
 |---------|------|--------|-------|
 |![WhatsApp Image 2023-06-14 at 15 41 472](https://github.com/CEER-FDiv/F12/assets/131421344/f4f0378b-7d95-4d16-b020-542496a03637)|![WhatsApp Image 2023-06-14 at 15 41 47](https://github.com/CEER-FDiv/F12/assets/131421344/0ee0ddec-d6a2-4455-8a22-3f0cc3aa5bf8)|![WhatsApp Image 2023-06-14 at 20 10 35](https://github.com/CEER-FDiv/F12/assets/131421344/18ddb521-b2af-4ae4-b73e-e5883ee7d777)|![WhatsApp Image 2023-06-14 at 20 11 092](https://github.com/CEER-FDiv/F12/assets/131421344/3bf9d379-c807-45cd-abd7-ec345c2b9f80)|
+
+### 1.12 Robot bot 
+|    1    |     2   |    3 |     4   |     5   |    6  |   
+|---------|---------|------|----------|---------|-------|
+|![1000036119](https://github.com/CEER-FDiv/F12/assets/131421344/7d658ec3-ba80-4a31-9842-bdc3109ce7fd)|
+![1000036122](https://github.com/CEER-FDiv/F12/assets/131421344/88599c7c-7c63-4108-a8bc-bd019d28bf4f)|
+
+
+
