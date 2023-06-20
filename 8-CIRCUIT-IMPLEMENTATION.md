@@ -9,6 +9,12 @@
 ### 8.3 Control unit 
 ![image](https://github.com/CEER-FDiv/F12/assets/131421344/3289fa61-52bf-4f03-9a63-04c689e5dcff)
 
+### 8.4 DC Motor 
+![image](https://github.com/CEER-FDiv/F12/assets/131421344/80e28c01-7d1a-4741-a4c2-fe4ca17713ed)
 
-### 8.2 Circuit diagram 
+### 8.5 Servo motor 
+![image](https://github.com/CEER-FDiv/F12/assets/131421344/cbe60981-692b-41aa-b1d5-beace1bc5973)
+
+
+### 8.6 Circuit diagram 
 
