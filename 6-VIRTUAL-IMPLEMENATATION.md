@@ -35,12 +35,14 @@
 
 
 ### 6.2 Detection unit 
+|    1      |     2     |    3     |
+|-----------|-----------|----------|
+|![image](https://github.com/CEER-FDiv/F12/assets/131421344/8e731e3c-b121-4a2f-b12f-a1a4b1ccc77b)|![image](https://github.com/CEER-FDiv/F12/assets/131421344/2ebaf678-eda5-41ce-97d7-dab60adc29c1)|![image](https://github.com/CEER-FDiv/F12/assets/131421344/0c61d466-93a6-4f78-8086-2509652e06fa)|
 
-![image](https://github.com/CEER-FDiv/F12/assets/131421344/8e731e3c-b121-4a2f-b12f-a1a4b1ccc77b)
-![image](https://github.com/CEER-FDiv/F12/assets/131421344/2ebaf678-eda5-41ce-97d7-dab60adc29c1)
 
 
-
+### 6.3 Motor 
+![image](https://github.com/CEER-FDiv/F12/assets/131421344/5653d366-753a-4578-a23c-f75d45369b85)
 
 
 
