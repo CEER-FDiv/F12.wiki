@@ -1,1 +1,1 @@
-### 7.1 MOTOR CALCULATION 
+### 7.1 Motor calculation 
