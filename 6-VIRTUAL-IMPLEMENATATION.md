@@ -45,10 +45,13 @@
 ![image](https://github.com/CEER-FDiv/F12/assets/131421344/5653d366-753a-4578-a23c-f75d45369b85)
 
 
+### 6.4 Mobility unit 
+|   1   |   2    |
+|-------|--------|
+|![image](https://github.com/CEER-FDiv/F12/assets/131421344/84445328-53e3-491a-b364-08699d6266d8)|![image](https://github.com/CEER-FDiv/F12/assets/131421344/1d157d59-5846-470b-81df-676a26cde95f)|
 
 
-
-### 6.3 Assembly of the machine<br>  
+### 6.5 Assembly of the machine<br>  
 |   1    |    2     |     3      |    4     |    5    |    6      |
 |----------|--------|----------|-----------|---------|----------|
 |![MACHINE 1 ](https://github.com/CEER-FDiv/F12/assets/131421344/1a9b40b7-6a3b-4095-9a67-47a8339e6301)|![MACHINE 2](https://github.com/CEER-FDiv/F12/assets/131421344/2acca985-82f9-4c20-8713-ab42c1afcd88)|![MACHINE 3](https://github.com/CEER-FDiv/F12/assets/131421344/63b57822-1bc8-4953-8278-a5248f2fd7a6)|![Screenshot 2023-06-10 231135](https://github.com/CEER-FDiv/F12/assets/131421344/efd2a683-9e57-4d67-9714-484259c39be1)|![3d model ](https://github.com/CEER-FDiv/F12/assets/131421344/b3aee3f0-b579-4bc8-bb86-fea1d5a4f9a9)|![Screenshot 2023-06-10 234736](https://github.com/CEER-FDiv/F12/assets/131421344/e36d6c67-4d3b-4959-940e-fa8e9283c4da)|
