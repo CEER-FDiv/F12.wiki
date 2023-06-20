@@ -1,1 +1,1 @@
-### 7.1 Motor calculation 
+### 7.1 Motor sizing 
