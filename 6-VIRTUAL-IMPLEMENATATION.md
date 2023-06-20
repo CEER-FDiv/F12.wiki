@@ -46,9 +46,9 @@
 
 
 ### 6.4 Mobility unit 
-|   1   |   2    |
-|-------|--------|
-|![image](https://github.com/CEER-FDiv/F12/assets/131421344/84445328-53e3-491a-b364-08699d6266d8)|![image](https://github.com/CEER-FDiv/F12/assets/131421344/1d157d59-5846-470b-81df-676a26cde95f)|
+|   1   |   2    |    3    |
+|-------|--------|---------|
+|![image](https://github.com/CEER-FDiv/F12/assets/131421344/84445328-53e3-491a-b364-08699d6266d8)|![image](https://github.com/CEER-FDiv/F12/assets/131421344/1d157d59-5846-470b-81df-676a26cde95f)|![image](https://github.com/CEER-FDiv/F12/assets/131421344/c32d30eb-dee0-403a-9618-bafd9206d330)|
 
 
 ### 6.5 Assembly of the machine<br>  
