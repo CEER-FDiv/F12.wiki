@@ -42,4 +42,3 @@
 
 
 
-### 6.3 Motor calculation 
