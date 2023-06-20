@@ -42,15 +42,15 @@
 
 
 ### 6.3 Motor 
-|   1    |    2    |
-|--------|---------|
-|![image](https://github.com/CEER-FDiv/F12/assets/131421344/5653d366-753a-4578-a23c-f75d45369b85)|![image](https://github.com/CEER-FDiv/F12/assets/131421344/22100c7c-3d0b-4e43-9e68-873a8e58553a)|
+|   1    |    2    |   3     |    4    | 
+|--------|---------|---------|---------|
+|![image](https://github.com/CEER-FDiv/F12/assets/131421344/5653d366-753a-4578-a23c-f75d45369b85)|![image](https://github.com/CEER-FDiv/F12/assets/131421344/22100c7c-3d0b-4e43-9e68-873a8e58553a)|![image](https://github.com/CEER-FDiv/F12/assets/131421344/8787113d-4f1c-4ddb-947e-74b564d276cd)|![image](https://github.com/CEER-FDiv/F12/assets/131421344/252d53f5-fdc3-4e23-a7f2-18646d02ce5b)|
 
 
 ### 6.4 Mobility unit 
-|   1   |   2    |    3    |
-|-------|--------|---------|
-|![image](https://github.com/CEER-FDiv/F12/assets/131421344/84445328-53e3-491a-b364-08699d6266d8)|![image](https://github.com/CEER-FDiv/F12/assets/131421344/1d157d59-5846-470b-81df-676a26cde95f)|![image](https://github.com/CEER-FDiv/F12/assets/131421344/c32d30eb-dee0-403a-9618-bafd9206d330)|
+|   1   |   2    |    3    |   4    |  
+|-------|--------|---------|--------|
+|![image](https://github.com/CEER-FDiv/F12/assets/131421344/84445328-53e3-491a-b364-08699d6266d8)|![image](https://github.com/CEER-FDiv/F12/assets/131421344/1d157d59-5846-470b-81df-676a26cde95f)|![image](https://github.com/CEER-FDiv/F12/assets/131421344/c32d30eb-dee0-403a-9618-bafd9206d330)|![image](https://github.com/CEER-FDiv/F12/assets/131421344/636a36c3-798c-43c5-a8f6-7d38f877395d)|
 
 
 ### 6.5 Control unit 
