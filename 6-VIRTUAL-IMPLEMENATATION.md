@@ -54,9 +54,10 @@
 
 
 ### 6.5 Control unit 
-|     1      |    2     |
-|------------|----------|
-|![image](https://github.com/CEER-FDiv/F12/assets/131421344/52111d28-c1c7-49ff-80f5-15170ddc61fb)|![image](https://github.com/CEER-FDiv/F12/assets/131421344/b28c2917-6af5-4100-8dad-cde7be7c0062)|
+|     1      |    2     |     3    |
+|------------|----------|----------|
+|![image](https://github.com/CEER-FDiv/F12/assets/131421344/52111d28-c1c7-49ff-80f5-15170ddc61fb)|![image](https://github.com/CEER-FDiv/F12/assets/131421344/b28c2917-6af5-4100-8dad-cde7be7c0062)|![image](https://github.com/CEER-FDiv/F12/assets/131421344/50b95593-83dd-4062-8502-ea361e05b193)|
+
 
 
 
