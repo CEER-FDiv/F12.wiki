@@ -42,7 +42,9 @@
 
 
 ### 6.3 Motor 
-![image](https://github.com/CEER-FDiv/F12/assets/131421344/5653d366-753a-4578-a23c-f75d45369b85)
+|   1    |    2    |
+|--------|---------|
+|![image](https://github.com/CEER-FDiv/F12/assets/131421344/5653d366-753a-4578-a23c-f75d45369b85)|![image](https://github.com/CEER-FDiv/F12/assets/131421344/22100c7c-3d0b-4e43-9e68-873a8e58553a)|
 
 
 ### 6.4 Mobility unit 
