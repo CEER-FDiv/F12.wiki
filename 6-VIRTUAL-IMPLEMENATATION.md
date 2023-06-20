@@ -34,7 +34,20 @@
 |![THREAD FOR HOPPER ](https://github.com/CEER-FDiv/F12/assets/131421344/6b0f8da2-2e2c-49f2-9120-c456496e8c57)|![THREADS 10](https://github.com/CEER-FDiv/F12/assets/131421344/4e4c0349-5d54-485e-a91c-96940ad44467)|
 
 
-### 6.2 Assembly of the machine<br>  
+### 6.2 Detection unit 
+
+![image](https://github.com/CEER-FDiv/F12/assets/131421344/8e731e3c-b121-4a2f-b12f-a1a4b1ccc77b)
+![image](https://github.com/CEER-FDiv/F12/assets/131421344/2ebaf678-eda5-41ce-97d7-dab60adc29c1)
+
+
+
+### 6.3 Display unit 
+![image](https://github.com/CEER-FDiv/F12/assets/131421344/d7533335-94d5-495e-b0ea-c46f9c6db968)
+
+
+
+
+### 6.4 Assembly of the machine<br>  
 |   1    |    2     |     3      |    4     |    5    |    6      |
 |----------|--------|----------|-----------|---------|----------|
 |![MACHINE 1 ](https://github.com/CEER-FDiv/F12/assets/131421344/1a9b40b7-6a3b-4095-9a67-47a8339e6301)|![MACHINE 2](https://github.com/CEER-FDiv/F12/assets/131421344/2acca985-82f9-4c20-8713-ab42c1afcd88)|![MACHINE 3](https://github.com/CEER-FDiv/F12/assets/131421344/63b57822-1bc8-4953-8278-a5248f2fd7a6)|![Screenshot 2023-06-10 231135](https://github.com/CEER-FDiv/F12/assets/131421344/efd2a683-9e57-4d67-9714-484259c39be1)|![3d model ](https://github.com/CEER-FDiv/F12/assets/131421344/b3aee3f0-b579-4bc8-bb86-fea1d5a4f9a9)|![Screenshot 2023-06-10 234736](https://github.com/CEER-FDiv/F12/assets/131421344/e36d6c67-4d3b-4959-940e-fa8e9283c4da)|
