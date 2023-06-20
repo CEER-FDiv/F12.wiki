@@ -4,7 +4,9 @@
 |![image](https://github.com/CEER-FDiv/F12/assets/131421344/d5033cf8-fbcc-4f20-845b-3af428702eb5)|![image](https://github.com/CEER-FDiv/F12/assets/131421344/c2f2e1ac-e240-4bb7-a5af-e4f56bde7bb0)|
 
 ### 8.2 Interface unit 
-![image](https://github.com/CEER-FDiv/F12/assets/131421344/cd4adde1-a0a6-489b-a930-ad6031d58f00)
+|     1      |    2     |
+|------------|----------|
+|![image](https://github.com/CEER-FDiv/F12/assets/131421344/cd4adde1-a0a6-489b-a930-ad6031d58f00)|![image](https://github.com/CEER-FDiv/F12/assets/131421344/335c40ac-184a-4bf0-a3ab-934deebc3836)|
 
 
 ### 8.3 Control unit 
@@ -26,7 +28,9 @@
 |![image](https://github.com/CEER-FDiv/F12/assets/131421344/78ec6465-38fd-493c-85c0-8ecbabd84086)| ![image](https://github.com/CEER-FDiv/F12/assets/131421344/eb9b5484-7f6a-4ca9-a48c-517969e5d5ce)|![image](https://github.com/CEER-FDiv/F12/assets/131421344/3fa18bac-03fc-4e44-83e8-7d348beb3eca)|
  
 ### 8.8 LED 
-![image](https://github.com/CEER-FDiv/F12/assets/131421344/7ed115fa-b4d3-42cc-b87a-2d6d08c0f6fe)
+|    1    |    2     |   
+|---------|----------|
+|![image](https://github.com/CEER-FDiv/F12/assets/131421344/7ed115fa-b4d3-42cc-b87a-2d6d08c0f6fe)|![image](https://github.com/CEER-FDiv/F12/assets/131421344/5cd7aa3d-ec5e-4c6e-8fa5-74ec7962dff5)|
 
 
 ### 8.8 Circuit diagram 
