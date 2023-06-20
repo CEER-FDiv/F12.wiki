@@ -6,6 +6,9 @@
 ### 8.2 Interface unit 
 ![image](https://github.com/CEER-FDiv/F12/assets/131421344/cd4adde1-a0a6-489b-a930-ad6031d58f00)
 
+### 8.3 Control unit 
+![image](https://github.com/CEER-FDiv/F12/assets/131421344/3289fa61-52bf-4f03-9a63-04c689e5dcff)
+
 
 ### 8.2 Circuit diagram 
 
