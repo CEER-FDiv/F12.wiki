@@ -16,7 +16,9 @@
 ![image](https://github.com/CEER-FDiv/F12/assets/131421344/cbe60981-692b-41aa-b1d5-beace1bc5973)
 
 ### 8.6 Mobility unit 
-![image](https://github.com/CEER-FDiv/F12/assets/131421344/78ec6465-38fd-493c-85c0-8ecbabd84086)
+|  1     |    2  |
+|--------|-------|
+|![image](https://github.com/CEER-FDiv/F12/assets/131421344/78ec6465-38fd-493c-85c0-8ecbabd84086)| ![image](https://github.com/CEER-FDiv/F12/assets/131421344/eb9b5484-7f6a-4ca9-a48c-517969e5d5ce)|
 
 
 ### 8.7 Circuit diagram 
