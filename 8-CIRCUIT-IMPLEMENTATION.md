@@ -15,11 +15,15 @@
 ### 8.5 Servo motor 
 ![image](https://github.com/CEER-FDiv/F12/assets/131421344/cbe60981-692b-41aa-b1d5-beace1bc5973)
 
-### 8.6 Mobility unit 
+### 8.6 Stepper motor 
+![image](https://github.com/CEER-FDiv/F12/assets/131421344/256308a5-b95a-4813-9bbe-75f7c59be6e3)
+
+
+### 8.7 Mobility unit 
 |  1     |    2  |
 |--------|-------|
 |![image](https://github.com/CEER-FDiv/F12/assets/131421344/78ec6465-38fd-493c-85c0-8ecbabd84086)| ![image](https://github.com/CEER-FDiv/F12/assets/131421344/eb9b5484-7f6a-4ca9-a48c-517969e5d5ce)|
 
 
-### 8.7 Circuit diagram 
+### 8.8 Circuit diagram 
 
