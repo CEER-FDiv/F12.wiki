@@ -31,7 +31,12 @@
 |    1    |    2     |   
 |---------|----------|
 |![image](https://github.com/CEER-FDiv/F12/assets/131421344/7ed115fa-b4d3-42cc-b87a-2d6d08c0f6fe)|![image](https://github.com/CEER-FDiv/F12/assets/131421344/5cd7aa3d-ec5e-4c6e-8fa5-74ec7962dff5)|
+ 
 
+### 8.9 Controlling unit 
+|   1    |   2   |
+|--------|-------|
+|![image](https://github.com/CEER-FDiv/F12/assets/131421344/31c5214a-0dc7-45d2-8b29-03a9725aa472)|![image](https://github.com/CEER-FDiv/F12/assets/131421344/c6f96ed8-2e23-4c65-b4e0-e9ed207a4d6e)|
 
-### 8.8 Circuit diagram 
+### 8.10 Circuit diagram 
 
