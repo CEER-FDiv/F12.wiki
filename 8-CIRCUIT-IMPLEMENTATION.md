@@ -1,5 +1,8 @@
 ### 8.1 Detection unit 
-![image](https://github.com/CEER-FDiv/F12/assets/131421344/d5033cf8-fbcc-4f20-845b-3af428702eb5)
+|    1     |   2    |
+|----------|---------|
+|![image](https://github.com/CEER-FDiv/F12/assets/131421344/d5033cf8-fbcc-4f20-845b-3af428702eb5)|![image](https://github.com/CEER-FDiv/F12/assets/131421344/c2f2e1ac-e240-4bb7-a5af-e4f56bde7bb0)|
+
 
 
 
