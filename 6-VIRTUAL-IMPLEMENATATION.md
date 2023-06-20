@@ -41,8 +41,7 @@
 
 
 
-### 6.3 Display unit 
-![image](https://github.com/CEER-FDiv/F12/assets/131421344/d7533335-94d5-495e-b0ea-c46f9c6db968)
+
 
 
 
