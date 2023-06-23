@@ -1,1 +1,1 @@
-### 7.1 Motor Sizing 
+### 7.1 Motor sizing 
