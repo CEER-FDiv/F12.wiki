@@ -16,9 +16,9 @@
 |![10d75f5a-6065-42b8-b8cd-cbbf0e4d5cdd](https://github.com/CEER-FDiv/F12/assets/131421344/7266c3d7-78b1-4c10-b05d-9360cf0c4dea)|![29870f98-4bfa-4b7c-8a33-51739b7c2b39](https://github.com/CEER-FDiv/F12/assets/131421344/5a5f1bbf-18c5-48a5-8b09-0fd8f1db3b56)|![837496b5-023f-4c11-a03c-7faf3c056c1e](https://github.com/CEER-FDiv/F12/assets/131421344/a2a9a2eb-7ebc-4fa9-aa2c-76c2aeb79296)|![7238a5ca-a448-4dff-bbb6-82cb04653643](https://github.com/CEER-FDiv/F12/assets/131421344/e80cbcfc-8c35-45cb-b5fc-0eb31ec72c51)|
 
 ## 1.4 Four Bar Mechanism
-|    1   |   2     |     3   |   4    |
-|--------|---------|---------|--------|
-|![AnyConv com__7b4429cc-c8cc-4063-943c-9a0e2193ec70](https://github.com/CEER-FDiv/F12/assets/131421344/4d46ab4e-cce3-4685-a446-185281a91201)|![AnyConv com__27f346c4-3365-4a52-ac25-b4ed1a38cf58](https://github.com/CEER-FDiv/F12/assets/131421344/2da39d44-f583-48fb-932a-076d500c3f29)|![AnyConv com__2543e446-f15b-4eef-9160-e82d33e9a42c](https://github.com/CEER-FDiv/F12/assets/131421344/8db1916a-496e-4af3-a760-1026be72046d)|![AnyConv com__37a26188-c538-4645-b6a6-6f934485038d](https://github.com/CEER-FDiv/F12/assets/131421344/b2a57cec-46a7-4dc6-8039-0c3a2b36ef38)|
+|    1   |   2     |    3    | 
+|--------|---------|---------|
+|![AnyConv com__7b4429cc-c8cc-4063-943c-9a0e2193ec70](https://github.com/CEER-FDiv/F12/assets/131421344/4d46ab4e-cce3-4685-a446-185281a91201)|![AnyConv com__27f346c4-3365-4a52-ac25-b4ed1a38cf58](https://github.com/CEER-FDiv/F12/assets/131421344/2da39d44-f583-48fb-932a-076d500c3f29)|![AnyConv com__37a26188-c538-4645-b6a6-6f934485038d](https://github.com/CEER-FDiv/F12/assets/131421344/b2a57cec-46a7-4dc6-8039-0c3a2b36ef38)|
 
 ## 1.6 Catapult/Launcher
 |   1    |    2    |     3   |    4   |
@@ -43,9 +43,9 @@
 |--------|----------|---------|---------|
 |![WhatsApp Image 2023-06-14 at 15 41 48](https://github.com/CEER-FDiv/F12/assets/131421344/2493b20d-e82a-4d45-8beb-65721b3ca36d)|![WhatsApp Image 2023-06-14 at 20 19 49](https://github.com/CEER-FDiv/F12/assets/131421344/563963aa-9ee1-4a9d-bc18-0114f749c1f7)|![WhatsApp Image 2023-06-14 at 20 11 09](https://github.com/CEER-FDiv/F12/assets/131421344/07011e04-e0f8-4ef3-8244-4beafc933ca5)|![WhatsApp Image 2023-06-14 at 20 19 48](https://github.com/CEER-FDiv/F12/assets/131421344/a8e16b79-04fd-42b9-8403-99f5d72ff0c9)|
 ### 1.11 Servo motor and stepper motor control with the app 
-|   1   |    2   |   3   |   4    |
-|---------|------|--------|-------|
-|![WhatsApp Image 2023-06-14 at 15 41 472](https://github.com/CEER-FDiv/F12/assets/131421344/f4f0378b-7d95-4d16-b020-542496a03637)|![WhatsApp Image 2023-06-14 at 15 41 47](https://github.com/CEER-FDiv/F12/assets/131421344/0ee0ddec-d6a2-4455-8a22-3f0cc3aa5bf8)|![WhatsApp Image 2023-06-14 at 20 10 35](https://github.com/CEER-FDiv/F12/assets/131421344/18ddb521-b2af-4ae4-b73e-e5883ee7d777)|![WhatsApp Image 2023-06-14 at 20 11 092](https://github.com/CEER-FDiv/F12/assets/131421344/3bf9d379-c807-45cd-abd7-ec345c2b9f80)|
+|   1   |    2   |   3   |   
+|---------|------|--------|
+|![WhatsApp Image 2023-06-14 at 15 41 472](https://github.com/CEER-FDiv/F12/assets/131421344/f4f0378b-7d95-4d16-b020-542496a03637)|![WhatsApp Image 2023-06-14 at 15 41 47](https://github.com/CEER-FDiv/F12/assets/131421344/0ee0ddec-d6a2-4455-8a22-3f0cc3aa5bf8)|![WhatsApp Image 2023-06-14 at 20 11 092](https://github.com/CEER-FDiv/F12/assets/131421344/3bf9d379-c807-45cd-abd7-ec345c2b9f80)|
 
 ### 1.12 BOT for controlling of machine 
 |  1    |   2      |     3    |   4      |    5       |     6   |    7      |   |
