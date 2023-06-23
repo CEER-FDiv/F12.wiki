@@ -31,3 +31,16 @@
 |   7   |   
 |-------|
 |![image](https://github.com/CEER-FDiv/F12/assets/131421344/57de31eb-047c-490c-b68d-85fbb0e3ec26)|
+
+Somnath 
+|    1    |    2    | 
+|---------|---------|
+|![image](https://github.com/CEER-FDiv/F12/assets/131421344/67078759-d1fa-41f8-9b9c-c4ada2bed8f8)|![image](https://github.com/CEER-FDiv/F12/assets/131421344/1d61e247-5a65-4244-9aaf-ce9057606d68)|
+
+|   3   |    4   |
+|-------|--------|
+|![image](https://github.com/CEER-FDiv/F12/assets/131421344/55b1b087-9ed6-4132-a5a4-f6742fa6b030)|![image](https://github.com/CEER-FDiv/F12/assets/131421344/1588f3dd-e2ca-461f-a614-46cc4159b0a9)|
+
+|   5   |    6   |
+|-------|--------|
+|![image](https://github.com/CEER-FDiv/F12/assets/131421344/326689f6-8e0f-4804-ae69-b67cea0e2855)|![image](https://github.com/CEER-FDiv/F12/assets/131421344/85465fee-9749-4d8f-aaa0-8384a1fae91f)|
