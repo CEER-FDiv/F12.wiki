@@ -11,9 +11,13 @@
 
 
 ## 1.3 Car Model making
-|   1    |    2    |   3     |   4    |
-|--------|---------|---------|--------|
-|![10d75f5a-6065-42b8-b8cd-cbbf0e4d5cdd](https://github.com/CEER-FDiv/F12/assets/131421344/7266c3d7-78b1-4c10-b05d-9360cf0c4dea)|![29870f98-4bfa-4b7c-8a33-51739b7c2b39](https://github.com/CEER-FDiv/F12/assets/131421344/5a5f1bbf-18c5-48a5-8b09-0fd8f1db3b56)|![837496b5-023f-4c11-a03c-7faf3c056c1e](https://github.com/CEER-FDiv/F12/assets/131421344/a2a9a2eb-7ebc-4fa9-aa2c-76c2aeb79296)|![7238a5ca-a448-4dff-bbb6-82cb04653643](https://github.com/CEER-FDiv/F12/assets/131421344/e80cbcfc-8c35-45cb-b5fc-0eb31ec72c51)|
+|   1    |    2    |  
+|--------|---------|
+|![10d75f5a-6065-42b8-b8cd-cbbf0e4d5cdd](https://github.com/CEER-FDiv/F12/assets/131421344/7266c3d7-78b1-4c10-b05d-9360cf0c4dea)|![29870f98-4bfa-4b7c-8a33-51739b7c2b39](https://github.com/CEER-FDiv/F12/assets/131421344/5a5f1bbf-18c5-48a5-8b09-0fd8f1db3b56)|
+
+| 3     |   4    |
+|-------|--------|
+|![837496b5-023f-4c11-a03c-7faf3c056c1e](https://github.com/CEER-FDiv/F12/assets/131421344/a2a9a2eb-7ebc-4fa9-aa2c-76c2aeb79296)|![7238a5ca-a448-4dff-bbb6-82cb04653643](https://github.com/CEER-FDiv/F12/assets/131421344/e80cbcfc-8c35-45cb-b5fc-0eb31ec72c51)|
 
 ## 1.4 Four Bar Mechanism
 |    1   |   2     |    3    | 
@@ -21,23 +25,53 @@
 |![AnyConv com__7b4429cc-c8cc-4063-943c-9a0e2193ec70](https://github.com/CEER-FDiv/F12/assets/131421344/4d46ab4e-cce3-4685-a446-185281a91201)|![AnyConv com__27f346c4-3365-4a52-ac25-b4ed1a38cf58](https://github.com/CEER-FDiv/F12/assets/131421344/2da39d44-f583-48fb-932a-076d500c3f29)|![AnyConv com__37a26188-c538-4645-b6a6-6f934485038d](https://github.com/CEER-FDiv/F12/assets/131421344/b2a57cec-46a7-4dc6-8039-0c3a2b36ef38)|
 
 ## 1.6 Catapult/Launcher
-|   1    |    2    |     3   |    4   |
-|--------|---------|---------|--------|
-|![AnyConv com__ffda85ac-f23b-44db-9c80-7a631405ce86](https://github.com/CEER-FDiv/F12/assets/131421344/f5903b3d-3a8e-44d1-a04b-46ff5e66f88c)|![AnyConv com__8ec7353b-ce9b-4d01-b0c1-5036021c1dd1](https://github.com/CEER-FDiv/F12/assets/131421344/84410c93-55d1-46c0-b23e-58df10a8fa3a)|![AnyConv com__8b8ac242-e94b-4139-adf0-f6dd06cc8b97](https://github.com/CEER-FDiv/F12/assets/131421344/5758a121-940c-40d3-864e-5f37394e1a5a)|![AnyConv com__ba09103d-7062-4bb8-854e-4cb4fbe4d2d3](https://github.com/CEER-FDiv/F12/assets/131421344/5c45ac8f-3cb9-4cdc-8817-945e00399655)|
+|   1    |    2    | 
+|--------|---------|
+|![AnyConv com__ffda85ac-f23b-44db-9c80-7a631405ce86](https://github.com/CEER-FDiv/F12/assets/131421344/f5903b3d-3a8e-44d1-a04b-46ff5e66f88c)|![AnyConv com__8ec7353b-ce9b-4d01-b0c1-5036021c1dd1](https://github.com/CEER-FDiv/F12/assets/131421344/84410c93-55d1-46c0-b23e-58df10a8fa3a)|
+
+|    3   |    4   |
+|--------|--------|
+|![AnyConv com__8b8ac242-e94b-4139-adf0-f6dd06cc8b97](https://github.com/CEER-FDiv/F12/assets/131421344/5758a121-940c-40d3-864e-5f37394e1a5a)|![AnyConv com__ba09103d-7062-4bb8-854e-4cb4fbe4d2d3](https://github.com/CEER-FDiv/F12/assets/131421344/5c45ac8f-3cb9-4cdc-8817-945e00399655)|
+
 
 ## 1.7 IR sensors/DC motor/SERVO motor with or without push button 
-|    1   |    2    |   3     |    4    |    5    |     6     |    7     |
-|--------|---------|---------|---------|---------|-----------|----------|
-|![AnyConv com__3ce0490f-6326-460d-86aa-06cc168d28ec](https://github.com/CEER-FDiv/F12/assets/131421344/2ca2ef4c-b5e9-45a5-8186-33f8eb66ff07)|![AnyConv com__f459a545-f76a-488d-b0ea-1b72c02bb682](https://github.com/CEER-FDiv/F12/assets/131421344/5aabfde0-4f31-473f-b19b-bfbc129fd36c)|![AnyConv com__68884173-5643-4213-aa43-52a09e5599e1](https://github.com/CEER-FDiv/F12/assets/131421344/3a0c306c-4d55-4b1f-b67f-303763670faa)|![AnyConv com__3cf3ad2e-13e8-4c15-bef6-f7473b3f76d6](https://github.com/CEER-FDiv/F12/assets/131421344/790f68b2-5b77-40a9-93a0-d848a653b24d)|![AnyConv com__0a72712f-bd06-41ca-84ba-b1e701812387 (1)](https://github.com/CEER-FDiv/F12/assets/131421344/0272aab0-c34f-4152-802b-bf037f8c89bf)|![AnyConv com__caa3fbdd-b82e-4361-8775-a79c82cde55e](https://github.com/CEER-FDiv/F12/assets/131421344/edf2a013-8c9e-4fc0-aa37-f9cade7e65a4)|![AnyConv com__3baeb33a-da8d-4edd-b935-7f590f0a4878](https://github.com/CEER-FDiv/F12/assets/131421344/c2f4524c-42b7-4d58-a7da-7cfc4e5438d4)|
+|    1   |    2    |   3     |  
+|--------|---------|---------|
+|![AnyConv com__3ce0490f-6326-460d-86aa-06cc168d28ec](https://github.com/CEER-FDiv/F12/assets/131421344/2ca2ef4c-b5e9-45a5-8186-33f8eb66ff07)|![AnyConv com__f459a545-f76a-488d-b0ea-1b72c02bb682](https://github.com/CEER-FDiv/F12/assets/131421344/5aabfde0-4f31-473f-b19b-bfbc129fd36c)|![AnyConv com__68884173-5643-4213-aa43-52a09e5599e1](https://github.com/CEER-FDiv/F12/assets/131421344/3a0c306c-4d55-4b1f-b67f-303763670faa)|
+
+|   4    |    5    |     6     |
+|--------|---------|-----------|
+|![AnyConv com__3cf3ad2e-13e8-4c15-bef6-f7473b3f76d6](https://github.com/CEER-FDiv/F12/assets/131421344/790f68b2-5b77-40a9-93a0-d848a653b24d)|![AnyConv com__0a72712f-bd06-41ca-84ba-b1e701812387 (1)](https://github.com/CEER-FDiv/F12/assets/131421344/0272aab0-c34f-4152-802b-bf037f8c89bf)|![AnyConv com__caa3fbdd-b82e-4361-8775-a79c82cde55e](https://github.com/CEER-FDiv/F12/assets/131421344/edf2a013-8c9e-4fc0-aa37-f9cade7e65a4)|
+
+|    7     |
+|----------|
+|![AnyConv com__3baeb33a-da8d-4edd-b935-7f590f0a4878](https://github.com/CEER-FDiv/F12/assets/131421344/c2f4524c-42b7-4d58-a7da-7cfc4e5438d4)|
+
 
 ## 1.8 Gear Train / Belt drive / Conveyer belt  / Screw driven linear actuator 
-|   1    |    2    |     3   |    4   |   5     |    6   |    7    |    8    |
-|--------|---------|---------|--------|---------|---------|---------|--------|
-|![WhatsApp Image 2023-06-07 at 16 43 10](https://github.com/CEER-FDiv/F12/assets/131421344/2b5ff629-d8e3-4c29-95a7-386cd4728d15)|![WhatsApp Image 2023-06-07 at 16 43 11](https://github.com/CEER-FDiv/F12/assets/131421344/24234827-eb39-483b-9315-05ccad672d26)|![WhatsApp Image 2023-06-07 at 16 43 12](https://github.com/CEER-FDiv/F12/assets/131421344/0ed1c34d-94d7-4cad-8ca8-53e17de1507d)|![WhatsApp Image 2023-06-07 at 16 43 13](https://github.com/CEER-FDiv/F12/assets/131421344/4fbecfc9-c015-4599-b4bc-c6e95fd1cec7)|![WhatsApp Image 2023-06-07 at 16 46 16](https://github.com/CEER-FDiv/F12/assets/131421344/6be06c69-1640-4ffb-8148-2d52232dfcf1)|![WhatsApp Image 2023-06-07 at 16 46 17](https://github.com/CEER-FDiv/F12/assets/131421344/a30d0509-4dc5-4c39-a806-727086faa2cc)|![WhatsApp Image 2023-06-07 at 16 46 18](https://github.com/CEER-FDiv/F12/assets/131421344/36a9c6c2-2060-4724-b1e5-cfabf22f8e5a)|![WhatsApp Image 2023-06-07 at 16 46 19](https://github.com/CEER-FDiv/F12/assets/131421344/11aa1667-50f0-4cfb-bd7e-1a474000535a)|
+|   1    |    2    |     3   | 
+|--------|---------|---------|
+|![WhatsApp Image 2023-06-07 at 16 43 10](https://github.com/CEER-FDiv/F12/assets/131421344/2b5ff629-d8e3-4c29-95a7-386cd4728d15)|![WhatsApp Image 2023-06-07 at 16 43 11](https://github.com/CEER-FDiv/F12/assets/131421344/24234827-eb39-483b-9315-05ccad672d26)|![WhatsApp Image 2023-06-07 at 16 43 12](https://github.com/CEER-FDiv/F12/assets/131421344/0ed1c34d-94d7-4cad-8ca8-53e17de1507d)|
+
+|    4   |   5     |    6   | 
+|-|-|-|
+|![WhatsApp Image 2023-06-07 at 16 43 13](https://github.com/CEER-FDiv/F12/assets/131421344/4fbecfc9-c015-4599-b4bc-c6e95fd1cec7)|![WhatsApp Image 2023-06-07 at 16 46 16](https://github.com/CEER-FDiv/F12/assets/131421344/6be06c69-1640-4ffb-8148-2d52232dfcf1)|![WhatsApp Image 2023-06-07 at 16 46 17](https://github.com/CEER-FDiv/F12/assets/131421344/a30d0509-4dc5-4c39-a806-727086faa2cc)|
+
+|   7    |    8    |
+|-|-|
+|![WhatsApp Image 2023-06-07 at 16 46 18](https://github.com/CEER-FDiv/F12/assets/131421344/36a9c6c2-2060-4724-b1e5-cfabf22f8e5a)|![WhatsApp Image 2023-06-07 at 16 46 19](https://github.com/CEER-FDiv/F12/assets/131421344/11aa1667-50f0-4cfb-bd7e-1a474000535a)|
+
+
 ## 1.9 Conveyer belt for transportation pulley system 
-|   1    |    2    |     3   |    4   |   5     | 
-|--------|---------|---------|--------|---------|
-|![WhatsApp Image 2023-06-09 at 16 45 55](https://github.com/CEER-FDiv/F12/assets/131421344/f69ec07d-0737-4f37-94bd-cf34a732fe42)|![WhatsApp Image 2023-06-09 at 16 45 56](https://github.com/CEER-FDiv/F12/assets/131421344/c12a3afe-b27c-4408-bc35-f80722d58499)|![WhatsApp Image 2023-06-09 at 16 45 567](https://github.com/CEER-FDiv/F12/assets/131421344/5557b8ac-01bf-4ded-85d7-88d8c04ccba8)|![WhatsApp Image 2023-06-09 at 16 45 568](https://github.com/CEER-FDiv/F12/assets/131421344/c4ea7086-5703-4ffc-a329-87495201354e)|![WhatsApp Image 2023-06-09 at 16 45 5789](https://github.com/CEER-FDiv/F12/assets/131421344/ef8a0f84-5118-4ac9-874e-33539a633a3c)|
+|   1    |    2    |     3   |   
+|--------|---------|---------|
+|![WhatsApp Image 2023-06-09 at 16 45 55](https://github.com/CEER-FDiv/F12/assets/131421344/f69ec07d-0737-4f37-94bd-cf34a732fe42)|![WhatsApp Image 2023-06-09 at 16 45 56](https://github.com/CEER-FDiv/F12/assets/131421344/c12a3afe-b27c-4408-bc35-f80722d58499)|![WhatsApp Image 2023-06-09 at 16 45 567](https://github.com/CEER-FDiv/F12/assets/131421344/5557b8ac-01bf-4ded-85d7-88d8c04ccba8)|
+
+
+| 4      |   5     | 
+|--------|---------|
+|![WhatsApp Image 2023-06-09 at 16 45 568](https://github.com/CEER-FDiv/F12/assets/131421344/c4ea7086-5703-4ffc-a329-87495201354e)|![WhatsApp Image 2023-06-09 at 16 45 5789](https://github.com/CEER-FDiv/F12/assets/131421344/ef8a0f84-5118-4ac9-874e-33539a633a3c)|
+
 ### 1.10 MIT App build 
 |   1    |    2     |   3     |    4    |
 |--------|----------|---------|---------|
