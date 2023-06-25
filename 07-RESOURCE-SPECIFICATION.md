@@ -33,7 +33,7 @@
  TORQUE CALCULATION :
 
 ### 7.3 Calculation for Adaptor Selection 
-
+/// REFRENCE LATER DELETE 
 ## 7.3.1 Dc motor 
 <html>
 <body>
