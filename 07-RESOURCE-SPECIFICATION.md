@@ -5,7 +5,8 @@
 ### 7.2 Motor sizing 
 
 
-## 7.2.1 CALCULATION FOR DC MOTORS
+## 7.2.1 Calculation for DC motor 
+
 
 ## For Dc Motor 1
 
