@@ -41,4 +41,8 @@
 ### 8.10 Circuit diagram 
 |     |    |
 |-|-|
-|![image](https://github.com/CEER-FDiv/F12/assets/131421344/ba497906-329b-46c5-80e5-5e450d514a12)|![image](https://github.com/CEER-FDiv/F12/assets/131421344/28941346-f607-447b-8d15-47a92245a45c)|
+|![image](https://github.com/CEER-FDiv/F12/assets/131421344/ba497906-329b-46c5-80e5-5e450d514a12)|![image](https://github.com/CEER-FDiv/F12/assets/131421344/67a2b9c3-d55e-4b1c-8ca7-d28b95e60613)|
+
+|     |
+|-|
+|![image](https://github.com/CEER-FDiv/F12/assets/131421344/28941346-f607-447b-8d15-47a92245a45c)|
