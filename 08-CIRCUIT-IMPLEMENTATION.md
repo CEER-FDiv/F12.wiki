@@ -39,6 +39,6 @@
 |![image](https://github.com/CEER-FDiv/F12/assets/131421344/31c5214a-0dc7-45d2-8b29-03a9725aa472)|![image](https://github.com/CEER-FDiv/F12/assets/131421344/c6f96ed8-2e23-4c65-b4e0-e9ed207a4d6e)|
 
 ### 8.10 Circuit diagram 
-|     |
-|-|
-|![image](https://github.com/CEER-FDiv/F12/assets/131421344/ba497906-329b-46c5-80e5-5e450d514a12)|
+|     |    |
+|-|-|
+|![image](https://github.com/CEER-FDiv/F12/assets/131421344/ba497906-329b-46c5-80e5-5e450d514a12)|![image](https://github.com/CEER-FDiv/F12/assets/131421344/28941346-f607-447b-8d15-47a92245a45c)|
