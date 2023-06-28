@@ -73,5 +73,17 @@
 |![Screenshot 2023-06-10 231135](https://github.com/CEER-FDiv/F12/assets/131421344/efd2a683-9e57-4d67-9714-484259c39be1)|![3d model ](https://github.com/CEER-FDiv/F12/assets/131421344/b3aee3f0-b579-4bc8-bb86-fea1d5a4f9a9)|![Screenshot 2023-06-10 234736](https://github.com/CEER-FDiv/F12/assets/131421344/e36d6c67-4d3b-4959-940e-fa8e9283c4da)|
 
 
+
+
+
+
 ### 6.7 Final Appearance 
+||
+|-|
 |![Screenshot 2023-06-10 234736](https://github.com/CEER-FDiv/F12/assets/131421344/e36d6c67-4d3b-4959-940e-fa8e9283c4da)|
+
+|||||
+|-|-|-|-|
+|![WhatsApp Image 2023-06-28 at 15 45 08](https://github.com/CEER-FDiv/F12/assets/131421344/580a0eeb-fbef-49ac-8431-9842b5558c80)|![WhatsApp Image 2023-06-28 at 15 45 09](https://github.com/CEER-FDiv/F12/assets/131421344/e037b3cb-6e8e-4aad-b841-a9a8d241d130)|![WhatsApp Image 2023-06-28 at 15 45 09](https://github.com/CEER-FDiv/F12/assets/131421344/f932dbb4-fd15-4b4f-acc4-b33bd9f99853)|![WhatsApp Image 2023-06-28 at 15 45 09](https://github.com/CEER-FDiv/F12/assets/131421344/6af1e36b-20d7-407e-a900-80fe24bf2bbe)|
+
+
