@@ -151,3 +151,29 @@
 |   5   |    6   |
 |-------|--------|
 |![image](https://github.com/CEER-FDiv/F12/assets/131421344/326689f6-8e0f-4804-ae69-b67cea0e2855)|![image](https://github.com/CEER-FDiv/F12/assets/131421344/85465fee-9749-4d8f-aaa0-8384a1fae91f)|
+
+
+
+
+### 1.14 Ethics 
+
+## 1.14.1 Rohan 
+
+|  |  
+|-|
+|![WhatsApp Image 2023-06-30 at 19 15 03](https://github.com/CEER-FDiv/F12/assets/131421344/1f2eb60b-c7a5-4709-b2df-4928a816a1aa)|
+
+## 1.14.2 Shraman 
+
+|   |
+|-|
+|![WhatsApp Image 2023-06-30 at 19 15 04](https://github.com/CEER-FDiv/F12/assets/131421344/bc82193f-251d-4bfd-8090-4b93acba6dd4)|
+
+## 1.14.3 Somnath 
+
+|  |
+|-|
+|![WhatsApp Image 2023-06-30 at 19 15 04](https://github.com/CEER-FDiv/F12/assets/131421344/631f446e-6019-4ce2-bcbe-5c0054484238)|
+
+
+ 
