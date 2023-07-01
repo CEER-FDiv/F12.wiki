@@ -1,4 +1,39 @@
-### 7.1 Mass calculation 
+## 7.1 Mass calculation
+ #### Acrylic Sheet mass of vehicle
+      Dimensions =23cm*12.7cm*12cm
+      Volume     =3505.2 cm^3
+      Mass       =3505.2*1.15
+                 =4030.98 gms= 4.030 kg
+ #### Acrylic Sheet mass of box hopper
+      Dimensions =12.5cm*10cm*8cm
+      Volume     =1000 cm^3
+      Mass       =1000*1.15
+                 =1150 gms= 1.15kg
+ #### Acrylic Sheet mass of seprator      
+      Dimensions =23cm*6cm
+      Volume     =138 cm^3
+      Mass       =158.7*1.15
+
+                 =158.7 gms= 0.1587kg
+
+### 7.1 Mass calculation
+ #### Acrylic Sheet mass of vehicle
+      Dimensions =23cm*12.7cm*12cm
+      Volume     =3505.2 cm^3
+      Mass       =3505.2*1.15
+                 =4030.98 gms= 4.030 kg
+ #### Acrylic Sheet mass of box hopper
+      Dimensions =12.5cm*10cm*8cm
+      Volume     =1000 cm^3
+      Mass       =1000*1.15
+                 =1150 gms= 1.15kg
+ #### Acrylic Sheet mass of seprator      
+      Dimensions =23cm*6cm
+      Volume     =138 cm^3
+      Mass       =158.7*1.15
+
+                 =158.7 gms= 0.1587kg
+
 
 
 
