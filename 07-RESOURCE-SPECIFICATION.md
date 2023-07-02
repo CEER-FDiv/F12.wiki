@@ -1,36 +1,78 @@
 ## 7.1 Mass calculation
  #### Acrylic Sheet mass of vehicle
-      Dimensions =23cm*12.7cm*12cm
-      Volume     =3505.2 cm^3
-      Mass       =3505.2*1.15
-                 =4030.98 gms= 4.030 kg
+      #### Side 1 
+      Dimensions =23cm*12.7cm*0.5cm
+      Volume     =146.05 cm^3
+      Mass       =146.05*1.15
+                 =167.95 gms= 0.16kg
+      #### Side 2 
+      Dimensions =12cm*23cm*0.5cm
+      Volume     =138 cm^3
+      Mass       =138*1.15
+                 =158.7 gms= 0.15kg
+      #### Side 3 
+      Dimensions =12.7cm*12cm*0.5cm
+      Volume     =76.2 cm^3
+      Mass       =76.2*1.15
+                 =87.63 gms= 0.08kg
+      #### Side 4
+      Dimensions =12cm*23cm*0.5cm
+      Volume     =138 cm^3
+      Mass       =138*1.15
+                 =158.7 gms= 0.15kg
+      #### Side 5 
+      Dimensions =12.7cm*12cm*0.5cm
+      Volume     =76.2 cm^3
+      Mass       =76.2*1.15
+                 =87.63 gms= 0.08kg
 
  #### Acrylic Sheet mass of box hopper
-      Dimensions =12.5cm*10cm*8cm
-      Volume     =1000 cm^3
-      Mass       =1000*1.15
-                 =1150 gms= 1.15kg
+      #### Side 1 
+      Dimensions =12.5cm*10cm*0.5cm
+      Volume     =62.5 cm^3
+      Mass       =62.5*1.15
+                 =71.87 gms= 0.07kg
+      #### Side 2
+      Dimensions =10cm*8cm*0.5cm
+      Volume     =40 cm^3
+      Mass       =40*1.15
+                 =46 gms  = 0.04kg
+      #### Side 3
+      Dimensions =12.5cm*8cm*0.5cm
+      Volume     =50 cm^3
+      Mass       =50*1.15
+                 =57.5 gms= 0.05kg
+      #### Side 4 
+      Dimensions =10cm*8cm*0.5cm
+      Volume     =40 cm^3
+      Mass       =40*1.15
+                 =46 gms  = 0.04kg
+
 
  #### Acrylic Sheet mass of seprator      
-      Dimensions =23cm*6cm
-      Volume     =138 cm^3
-      Mass       =158.7*1.15
-                 =158.7 gms= 0.1587kg
+      Dimensions =23cm*6cm*0.5cm
+      Volume     =69 cm^3
+      Mass       =69*1.15
+                 =79.35 gms= 0.07kg
 
  #### Acrylic Sheet mass of connector 
-      Dimensions          =6cm*6cm
+      Dimensions          =6cm*6cm*0.5cm
       Number of connector =2 
-      Volume              =2 * 12cm^3
-      Mass                =24*1.15
-                          =27.6 gms= 0.02kg
+      Volume              =2 * 6 cm^3
+      Mass                =12*1.15
+                          =13.8 gms= 0.01kg
 #### Mass of ping pong balls
      number of ping-pong balls  =8 balls
      mass of one ping-pong ball =2.7gms
      mass of 8 ping-pong ball   =8*2.7gms
-                                =21.6 gms=0.02kg
+                                =21.6 gms  =0.02kg
+#### Mass of 4 Dc motor
+     Mass of 1 Dc motor = 300 gms
+     Mass of 4 Dc motor = 4*300 gms
+                        = 1200 gms  = 1.2kg
 #### Total mass on the Dc motor
-     Total mass = 4.030kg + 1.15kg + 0.1587kg + 0.02kg + 0.02kg
-                =5.37 kg
+     Total mass = 0.16kg + 0.15kg + 0.08kg + 0.15kg + 0.08kg + 0.07kg + 0.04kg + 0.05kg + 0.04kg + 0.07kg + 0.01kg + 0.02kg + 1.2kg
+                = 2.1kg         
 
 
 
