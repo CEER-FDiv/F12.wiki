@@ -39,9 +39,10 @@
 
 ### 7.2.1 Calculation for DC motor 
 ## 7.1.2 Force :- 
-F = FA + mg [sin(theta) + n cos(theta)]
-  = 0 + 0.52173 [ sin(50) + 0.7cos(50)]
-  = 0.7 kg-cm
+ Force     =m*g*u
+           =5.37*9.8*0.35
+           =18.41 gms^-2
+
 _______________________________________________________________
 ## Torque = Force x Radius
           = 0.7 x 2.5 
