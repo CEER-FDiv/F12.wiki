@@ -1,48 +1,48 @@
 ## 7.1 Mass calculation
  #### Acrylic Sheet mass of vehicle
-      #### Side 1 
+ #### Side 1 
       Dimensions =23cm*12.7cm*0.5cm
       Volume     =146.05 cm^3
       Mass       =146.05*1.15
                  =167.95 gms= 0.16kg
-      #### Side 2 
+ #### Side 2 
       Dimensions =12cm*23cm*0.5cm
       Volume     =138 cm^3
       Mass       =138*1.15
                  =158.7 gms= 0.15kg
-      #### Side 3 
+#### Side 3 
       Dimensions =12.7cm*12cm*0.5cm
       Volume     =76.2 cm^3
       Mass       =76.2*1.15
                  =87.63 gms= 0.08kg
-      #### Side 4
+#### Side 4
       Dimensions =12cm*23cm*0.5cm
       Volume     =138 cm^3
       Mass       =138*1.15
                  =158.7 gms= 0.15kg
-      #### Side 5 
+#### Side 5 
       Dimensions =12.7cm*12cm*0.5cm
       Volume     =76.2 cm^3
       Mass       =76.2*1.15
                  =87.63 gms= 0.08kg
 
- #### Acrylic Sheet mass of box hopper
-      #### Side 1 
+#### Acrylic Sheet mass of box hopper
+#### Side 1 
       Dimensions =12.5cm*10cm*0.5cm
       Volume     =62.5 cm^3
       Mass       =62.5*1.15
                  =71.87 gms= 0.07kg
-      #### Side 2
+#### Side 2
       Dimensions =10cm*8cm*0.5cm
       Volume     =40 cm^3
       Mass       =40*1.15
                  =46 gms  = 0.04kg
-      #### Side 3
+#### Side 3
       Dimensions =12.5cm*8cm*0.5cm
       Volume     =50 cm^3
       Mass       =50*1.15
                  =57.5 gms= 0.05kg
-      #### Side 4 
+#### Side 4 
       Dimensions =10cm*8cm*0.5cm
       Volume     =40 cm^3
       Mass       =40*1.15
@@ -72,8 +72,12 @@
                         = 1200 gms  = 1.2kg
 #### Total mass on the Dc motor
      Total mass = 0.16kg + 0.15kg + 0.08kg + 0.15kg + 0.08kg + 0.07kg + 0.04kg + 0.05kg + 0.04kg + 0.07kg + 0.01kg + 0.02kg + 1.2kg
-                = 2.1kg         
+                = 2.1kg
 
+####load        
+Total mass = load   = 2.1kg
+load per motor(l/m) = 2.1/4 = 0.525kg
+     
 
 
 ### 7.2 Motor sizing 
@@ -81,18 +85,20 @@
 
 ### 7.2.1 Calculation for DC motor 
 ## 7.1.2 Force :- 
- Force     =m*g*u
-           =5.37*9.8*0.35
-           =18.41 gms^-2
+ Force     =m*g*n
+           =0.525*9.8*0.35
+           =1.80 kg-cm
 
 _______________________________________________________________
-## Torque = Force x Radius
-          = 0.7 x 2.5 
-          = 1.75 kg-cm
+## Torque 
+
+   Torque = Force x Radius
+          = 0.80 x 2.5
+          = 4.5 kg-cm
 
 ### Considering factor of safety :- 1.5
-## Torque = 1.75 x 1.5 
-          = 2.625 kg-cm
+## Torque = 4.5 x 1.5 
+          = 6.75 kg-cm
 
 
 ###  For Dc Motor 1
