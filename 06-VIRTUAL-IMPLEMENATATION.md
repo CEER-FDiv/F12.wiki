@@ -18,17 +18,18 @@
 |--------------|-------------|---------------------|----------------|
 |![LINK FOR ROD 1 ](https://github.com/CEER-FDiv/F12/assets/131421344/aa26b4b9-0377-4082-af73-6e6e2e149e8b)|![LINK FOR ROD 2](https://github.com/CEER-FDiv/F12/assets/131421344/f16828af-a12b-4ef4-8a4f-15cfa1975dcb)|![LINK FOR ROD 3](https://github.com/CEER-FDiv/F12/assets/131421344/c9726a3b-ecde-48f9-8915-1498913f0cc3)|![LINK FOR ROD 4](https://github.com/CEER-FDiv/F12/assets/131421344/b321bd09-92d6-4300-bef3-9fe09fccda9c)|
 
-### 6.1.5 Hopper Wheel<br>
-|     1      |       2          |
-|------------|------------------|
-|![FRONT WHEEL OF HOPPER ](https://github.com/CEER-FDiv/F12/assets/131421344/2bb357e2-9ad4-47c8-bf5e-95f4309adf4c)|![2ND WHEEL FOR HOPPER ](https://github.com/CEER-FDiv/F12/assets/131421344/ad4bb4b1-42c7-4bff-a782-4d93b0c3bcf7)|
+### 6.1.5 Collector and storage box <br>
+|     1      |  
+|------------|
+|<img width="557" alt="image" src="https://github.com/CEER-FDiv/F12/assets/131421344/729f7670-fe69-462b-8fa3-ee67318a9007">|
+
 
 ### 6.1.6 Link connecting hopper<br> 
 |     1     |       2      |
 |------------|--------------|
 |![HOPPER LINK 1](https://github.com/CEER-FDiv/F12/assets/131421344/c73dbad7-761c-44b5-a056-0c9f2f7969b1)|![HOPPER LINK 2](https://github.com/CEER-FDiv/F12/assets/131421344/77be35c1-eb63-43b4-9674-ed1175e20141)|
 
-### 6.1.7 Threads for hopper<br> 
+### 6.1.7 Threads for box<br> 
 |      1       |           2          |
 |----------|------------|
 |![THREAD FOR HOPPER ](https://github.com/CEER-FDiv/F12/assets/131421344/6b0f8da2-2e2c-49f2-9120-c456496e8c57)|![THREADS 10](https://github.com/CEER-FDiv/F12/assets/131421344/4e4c0349-5d54-485e-a91c-96940ad44467)|
