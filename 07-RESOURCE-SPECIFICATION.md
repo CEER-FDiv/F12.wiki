@@ -113,7 +113,7 @@ _______________________________________________________________
  TORQUE CALCULATION :Torque = Force x Radius
                             = 0.49 x 3
                             = 1.5 kg-cm
-                     Considering factor of safety :- 1.5
+###  Considering factor of safety :- 1.5
                      Torque = 1.5 x 1.5 
                             = 2.25 kg-cm
 
@@ -123,12 +123,12 @@ _______________________________________________________________
            =0.525*0.95
            =0.49 kg-cm
 
- TORQUE CALCULATION :orque = Force x Radius
-          = 0.49 x 3
-          = 1.5 kg-cm
-Considering factor of safety :- 1.5
-Torque = 1.5 x 1.5 
-       = 2.25 kg-cm
+ TORQUE CALCULATION :Torque = Force x Radius  
+                            = 0.49 x 3
+                            = 1.5 kg-cm
+###  Considering factor of safety :- 1.5
+                    Torque = 1.5 x 1.5 
+                           = 2.25 kg-cm
 ### For Dc Motor 3
 
  FORCE CALCULATION :=m*n
@@ -138,23 +138,27 @@ Torque = 1.5 x 1.5
  TORQUE CALCULATION :Torque = Force x Radius
                             = 0.49 x 3
                             = 1.5 kg-cm
-                            Considering factor of safety :- 1.5
-                            Torque = 1.5 x 1.5 
+###  Considering factor of safety :- 1.5
+                     Torque = 1.5 x 1.5 
                             = 2.25 kg-cm
 
 ### For Dc Motor 4
 
  FORCE CALCULATION :=m*n
-           =0.525*0.95
-           =0.49 kg-cm
+                    =0.525*0.95
+                    =0.49 kg-cm
 
- TORQUE CALCULATION :orque = Force x Radius
-          = 0.49 x 3
-          = 1.5 kg-cm
-Considering factor of safety :- 1.5
-Torque = 1.5 x 1.5 
-       = 2.25 kg-cm
-
+ TORQUE CALCULATION :Torque = Force x Radius
+                            = 0.49 x 3
+                            = 1.5 kg-cm
+###  Considering factor of safety :- 1.5
+                     Torque = 1.5 x 1.5 
+                            = 2.25 kg-cm
+_________________________________________________________________
+## From the Torque to rpm rating table .....
+_________________________________________________________________
+## Motor selected:- 150 rpm 4 DC motor  selected. 
+_________________________________________________________________
 ### 7.3 Calculation for Adaptor Selection 
 
 ### 7.3.1 Dc motor 
