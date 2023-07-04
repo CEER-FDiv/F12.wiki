@@ -5,12 +5,12 @@
 
 | SL No | Consumables | L(m) | W(m) | T/D(m) | Vol. | Weight | Quantity | Tot. Vol. | Tot. Weight | Unit Embodied energy MJ/Kg | Unit Embodied energy MJ/m^3 | Tot. Embodied energy |
 |-----|-------------|------|------|--------|------|--------|----------|-----------|-------------|-----------------------------|--------------------------------|---------------------|
-|1. | Acryllic sheet(collector) | 0.127 | 0.05 | 0.004 | 2.54*10^-5 m^3 | - | 5 | 1.06*10^-4 m^3 | - | - | 44.2 | 4.68*10^-3 MJ|
-|2. | Acryllic sheet (storage)| 0.127 | 0.05 | 0.004 | 2.54*10^-5 m^3 | - | 4 | 1.06*10^-4 m^3 | - | - | 44.2 | 4.68*10^-3 MJ|
-|3. | Wheels         |       |      |       |                |   |   |                |   |   |      |              |
-|4. | L-Clamps | - | - | - | - | 0.02 Kg | 12 | - | 0.24 Kg | 153 | - | 36.72 MJ|
-|5. | Nut and Bolt | - | - | - | - | 0.005 Kg | 6 | - | 0.12 Kg | 153 | - | 18.66 MJ|
-|Total Embodied Energy |   |   |   |   |   |   |   |   |   |   |   | 55.393 MJ|
+|1. | Acryllic sheet (collector)| 0.23   |  0.12   | 0.025      | 6.9x10^-3    |   1.035   | 5  |  3.45x10^-3 | 5.175  | -| 117  | 605.475      |
+|2. | Acryllic sheet (storage)  |  0.12  |    0.10 |  0.002     | 2.4x10^-4    |    0.36        | 4  | 9.6x10^-4 | 1.44  |- |  117    |   168.48    |
+|3. | Acryllic sheet (seprator) |   0.23 |    0.6  |   0.005    |  6.9x10^-4   |    1.035        | 1  | 6.9x10^-4 | 1.035 |- |  117    |  121.095       |
+|4. | Acryllic sheet (connector)|    0.6 |     0.6 |   0.005    |  1.8x10^-3   |      2.7      |  1 |  1.8x10^-3 |  2.7  |- |   117   |    315.9    |
+|5. | Nut and Bolt | - | - | - | - | 0.2 | - | - | 0.2 | 153 | - | 30.6 MJ|
+|Total Embodied Energy |   |   |   |   |   |   |   |   |   |   |   | 1241.55 MJ|
 
 <!--EndFragment-->
 </body>
