@@ -109,12 +109,12 @@ _______________________________________________________________
                     =0.525*0.95
            =0.49 kg-cm
 
- TORQUE CALCULATION :orque = Force x Radius
-          = 0.49 x 3
-          = 1.5 kg-cm
-Considering factor of safety :- 1.5
-Torque = 1.5 x 1.5 
-       = 2.25 kg-cm
+ TORQUE CALCULATION :Torque = Force x Radius
+                            = 0.49 x 3
+                            = 1.5 kg-cm
+                     Considering factor of safety :- 1.5
+                     Torque = 1.5 x 1.5 
+                            = 2.25 kg-cm
 
 ### For Dc Motor 2
 
