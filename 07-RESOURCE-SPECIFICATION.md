@@ -91,39 +91,68 @@ load per motor(l/m) = 2.1/4 = 0.525kg
 
 _______________________________________________________________
 ## Torque 
-
    Torque = Force x Radius
           = 0.49 x 3
           = 1.5 kg-cm
-
+_______________________________________________________________
 ### Considering factor of safety :- 1.5
-## Torque = 1.5 x 1.5 
-          = 2.25 kg-cm
+_______________________________________________________________
+## Torque 
+Torque = 1.5 x 1.5 
+       = 2.25 kg-cm
+_______________________________________________________________
 
 
 ###  For Dc Motor 1
 
- FORCE CALCULATION :
+ FORCE CALCULATION :=m*n
+                    =0.525*0.95
+           =0.49 kg-cm
 
- TORQUE CALCULATION :
+ TORQUE CALCULATION :orque = Force x Radius
+          = 0.49 x 3
+          = 1.5 kg-cm
+Considering factor of safety :- 1.5
+Torque = 1.5 x 1.5 
+       = 2.25 kg-cm
 
 ### For Dc Motor 2
 
- FORCE CALCULATION :
+ FORCE CALCULATION :=m*n
+           =0.525*0.95
+           =0.49 kg-cm
 
- TORQUE CALCULATION :
-
+ TORQUE CALCULATION :orque = Force x Radius
+          = 0.49 x 3
+          = 1.5 kg-cm
+Considering factor of safety :- 1.5
+Torque = 1.5 x 1.5 
+       = 2.25 kg-cm
 ### For Dc Motor 3
 
- FORCE CALCULATION :
+ FORCE CALCULATION :=m*n
+           =0.525*0.95
+           =0.49 kg-cm
 
- TORQUE CALCULATION :
+ TORQUE CALCULATION :Torque = Force x Radius
+                            = 0.49 x 3
+                            = 1.5 kg-cm
+                            Considering factor of safety :- 1.5
+                            Torque = 1.5 x 1.5 
+                            = 2.25 kg-cm
 
 ### For Dc Motor 4
 
- FORCE CALCULATION :
+ FORCE CALCULATION :=m*n
+           =0.525*0.95
+           =0.49 kg-cm
 
- TORQUE CALCULATION :
+ TORQUE CALCULATION :orque = Force x Radius
+          = 0.49 x 3
+          = 1.5 kg-cm
+Considering factor of safety :- 1.5
+Torque = 1.5 x 1.5 
+       = 2.25 kg-cm
 
 ### 7.3 Calculation for Adaptor Selection 
 
