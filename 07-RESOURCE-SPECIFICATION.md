@@ -74,7 +74,7 @@
      Total mass = 0.16kg + 0.15kg + 0.08kg + 0.15kg + 0.08kg + 0.07kg + 0.04kg + 0.05kg + 0.04kg + 0.07kg + 0.01kg + 0.02kg + 1.2kg
                 = 2.1kg
 
-####load        
+#### Load        
 Total mass = load   = 2.1kg
 load per motor(l/m) = 2.1/4 = 0.525kg
      
@@ -84,7 +84,8 @@ load per motor(l/m) = 2.1/4 = 0.525kg
 
 
 ### 7.2.1 Calculation for DC motor 
-## 7.1.2 Force :- 
+_____________________________________________________________
+## Force 
  Force     =m*n
            =0.525*0.95
            =0.49 kg-cm
