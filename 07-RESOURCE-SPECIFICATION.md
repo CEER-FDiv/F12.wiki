@@ -85,20 +85,20 @@ load per motor(l/m) = 2.1/4 = 0.525kg
 
 ### 7.2.1 Calculation for DC motor 
 ## 7.1.2 Force :- 
- Force     =m*g*n
-           =0.525*9.8*0.35
-           =1.80 kg-cm
+ Force     =m*n
+           =0.525*0.95
+           =0.49 kg-cm
 
 _______________________________________________________________
 ## Torque 
 
    Torque = Force x Radius
-          = 0.80 x 2.5
-          = 4.5 kg-cm
+          = 0.49 x 3
+          = 1.5 kg-cm
 
 ### Considering factor of safety :- 1.5
-## Torque = 4.5 x 1.5 
-          = 6.75 kg-cm
+## Torque = 1.5 x 1.5 
+          = 2.25 kg-cm
 
 
 ###  For Dc Motor 1
