@@ -67,11 +67,8 @@
 ### 6.6 Assembly of the machine<br>  
 |   1    |    2     |     3      |   
 |--------|----------|------------|
-|![MACHINE 1 ](https://github.com/CEER-FDiv/F12/assets/131421344/1a9b40b7-6a3b-4095-9a67-47a8339e6301)|![MACHINE 2](https://github.com/CEER-FDiv/F12/assets/131421344/2acca985-82f9-4c20-8713-ab42c1afcd88)|![MACHINE 3](https://github.com/CEER-FDiv/F12/assets/131421344/63b57822-1bc8-4953-8278-a5248f2fd7a6)|
+|<img width="617" alt="image" src="https://github.com/CEER-FDiv/F12/assets/131421344/87c2c4d9-2841-47df-aab1-12f08d594b43">|<img width="534" alt="image" src="https://github.com/CEER-FDiv/F12/assets/131421344/20cc6f14-aad9-45b7-bbf5-fb7a9e7d493a">|<img width="638" alt="image" src="https://github.com/CEER-FDiv/F12/assets/131421344/b45304f9-542d-4681-b223-d0d3b64f3aa2">|
 
-|   4     |    5    |    6      |
-|---------|---------|-----------|
-|![Screenshot 2023-06-10 231135](https://github.com/CEER-FDiv/F12/assets/131421344/efd2a683-9e57-4d67-9714-484259c39be1)|![3d model ](https://github.com/CEER-FDiv/F12/assets/131421344/b3aee3f0-b579-4bc8-bb86-fea1d5a4f9a9)|![Screenshot 2023-06-10 234736](https://github.com/CEER-FDiv/F12/assets/131421344/e36d6c67-4d3b-4959-940e-fa8e9283c4da)|
 
 
 
@@ -81,7 +78,7 @@
 ### 6.7 Final Appearance 
 ||
 |-|
-|![Screenshot 2023-06-10 234736](https://github.com/CEER-FDiv/F12/assets/131421344/e36d6c67-4d3b-4959-940e-fa8e9283c4da)|
+|<img width="746" alt="image" src="https://github.com/CEER-FDiv/F12/assets/131421344/b4f6913b-6b2f-4ae9-8611-d3721e3bab96">|
 
 |||||
 |-|-|-|-|
