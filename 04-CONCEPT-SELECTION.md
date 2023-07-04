@@ -66,7 +66,8 @@
 
 ### 4.4 Selected concept : 
 
-![WhatsApp Image 2023-06-23 at 5 56 39 PM](https://github.com/CEER-FDiv/F12/assets/131294001/daf184c6-0b2d-4ee3-930f-9956da220336)
+![1debda4f-620f-4648-b0af-0e64a333957c](https://github.com/CEER-FDiv/F12/assets/131294001/8519d38b-6a44-4ca2-9ae3-4646258019a4)
+
 
 
 ### Justification :
