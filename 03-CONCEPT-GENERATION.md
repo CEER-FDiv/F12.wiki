@@ -56,7 +56,7 @@ Concept 01 : Somnath's concept
 Concept 02 : Shraman's concept
 
 
-![WhatsApp Image 2023-05-11 at 7 39 01 PM](https://github.com/CEER-FDiv/F12/assets/131294001/071b08ee-5b92-423e-948e-2572c8656012)
+![WhatsApp Image 2023-07-05 at 14 17 26](https://github.com/CEER-FDiv/F12/assets/131421344/db9493f7-86b2-4388-aac8-8d1d518cf620)
 
 
 Concept 03 : Rohan's concept
