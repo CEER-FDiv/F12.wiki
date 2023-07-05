@@ -71,10 +71,6 @@
 
 
 
-### Justification :
-We choosed this concept because we think it is  more efficient than other means , i.e <br>
-Its main function is to collect the ping pong ball in discipline manner , which will be  scattered on the ground  ,
-Firstly it will be app controlled which will be controlled by the app , It will collect the Ping pong ball which is scattered on the ground through the means of vaccum present in the machine and it will be stored in the container which will be empty . It will collect the Ping pong ball by not harming the environment i.e Userfriendly .  Secondly it will run on the power source i.e Battery  . Basically it will move in forward , reverse , right or left direction i.e it can move in 360°, all direction to colllect the Ping pong ball .
 
 
 
