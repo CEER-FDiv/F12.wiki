@@ -83,6 +83,6 @@
 3d model 
 |||
 |-|-|
-|![WhatsApp Image 2023-06-28 at 15 45 09](https://github.com/CEER-FDiv/F12/assets/131421344/e037b3cb-6e8e-4aad-b841-a9a8d241d130)|![WhatsApp Image 2023-06-28 at 15 45 09](https://github.com/CEER-FDiv/F12/assets/131421344/f932dbb4-fd15-4b4f-acc4-b33bd9f99853)|
+|![WhatsApp Image 2023-07-05 at 14 20 55](https://github.com/CEER-FDiv/F12/assets/131421344/9629ef9b-c60b-42a8-9f7b-777dba11f8f2)|![WhatsApp Image 2023-07-05 at 14 20 56](https://github.com/CEER-FDiv/F12/assets/131421344/8bedbf03-ecf8-40e5-8f9c-3e22077d73bf)|
 
 
